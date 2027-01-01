@@ -1,0 +1,163 @@
+{
+  "success": true,
+  "message": "Courses retrieved successfully",
+  "data": [
+    {
+      "_id": "69f081f6ff50429bb2340208",
+      "name": "PG Certificate Programme in Advanced Computing (PGCP-AC)",
+      "slug": "pg-certificate-programme-in-advanced-computing-pgcp-ac",
+      "category": {
+        "_id": "69dd18fc28569bcc15982e6c",
+        "slug": "post-graduate-diploma-programmes",
+        "icon": "fa-university",
+        "name": "Post Graduate Diploma Programmes"
+      },
+      "description": "\u003Cp\u003E\u003Cspan style=\"color: rgb(33, 37, 41); background-color: rgb(255, 255, 255);\"\u003EThis&nbsp;course&nbsp;is&nbsp;targeted&nbsp;towards&nbsp;engineering&nbsp;graduates&nbsp;and&nbsp;MCA/MSc&nbsp;who&nbsp;wish&nbsp;to&nbsp;enter&nbsp;the&nbsp;field&nbsp;of&nbsp;advanced&nbsp;computing.&nbsp;The&nbsp;aim&nbsp;of&nbsp;this&nbsp;course&nbsp;is&nbsp;to&nbsp;prepare&nbsp;students&nbsp;to&nbsp;be&nbsp;able&nbsp;to&nbsp;work&nbsp;in&nbsp;the&nbsp;current&nbsp;technological&nbsp;landscape,&nbsp;keep&nbsp;pace&nbsp;with&nbsp;the&nbsp;changes&nbsp;taking&nbsp;place&nbsp;in&nbsp;technology&nbsp;and&nbsp;meet&nbsp;the&nbsp;needs&nbsp;of&nbsp;the&nbsp;ever-growing&nbsp;information&nbsp;technology&nbsp;industry.&nbsp;The&nbsp;entire&nbsp;curriculum,&nbsp;syllabus,&nbsp;teaching&nbsp;methodology&nbsp;and&nbsp;course&nbsp;style&nbsp;are&nbsp;based&nbsp;on&nbsp;the&nbsp;rich&nbsp;research&nbsp;and&nbsp;development&nbsp;background&nbsp;of&nbsp;C-DAC.&nbsp;The&nbsp;PGCP-AC&nbsp;course,&nbsp;running&nbsp;successfully&nbsp;for&nbsp;over&nbsp;25&nbsp;years,&nbsp;has&nbsp;produced&nbsp;thousands&nbsp;of&nbsp;professionals&nbsp;who&nbsp;are&nbsp;well&nbsp;placed&nbsp;in&nbsp;the&nbsp;industry&nbsp;today.\u003C/span\u003E\u003C/p\u003E",
+      "prerequisites": ["CDAC Common Admission Test"],
+      "learningOutcomes": [
+        "After completing the course students will be able to acquire the following skills:",
+        "Using technologies to effectively access and interpret information",
+        "Apply their analytical skills to investigate unfamiliar problems using web technologies like HTML 5.0, CSS, Java Script, Jquery, React JS",
+        "Using quantitative data confidently and competently",
+        "Using communication technologies effectively",
+        "Understanding the multi-tier architecture of the web-based enterprise applications used. Enterprise JavaBeans. Integrating Servlets, JSPs with EJBs and databases in a J2EE application",
+        "NET architecture, developing and maintaining applications"
+      ],
+      "featured": true,
+      "isActive": true,
+      "viewCount": 6446,
+      "createdAt": "2026-04-28T09:46:30.592Z",
+      "updatedAt": "2026-12-29T10:38:41.151Z",
+      "duration": {
+        "value": 1200,
+        "unit": "hours"
+      },
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1777810016339-8978b8ce.jpg",
+      "shortDescription": "The most popular PG certificate programme of C-DAC is PGCP-AC. ",
+      "visibleOn": ["sunbeaminfo.com"]
+    },
+    {
+      "_id": "69f08f4cff50429bb234053e",
+      "name": "Post Graduate Certificate Programme in Mobile Computing (PGCP-MC)",
+      "slug": "post-graduate-certificate-programme-in-mobile-computing-pgcp-mc",
+      "category": {
+        "_id": "69dd18fc28569bcc15982e6c",
+        "slug": "post-graduate-diploma-programmes",
+        "icon": "fa-university",
+        "name": "Post Graduate Diploma Programmes"
+      },
+      "description": "\u003Cp\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(33, 37, 41);\"\u003EThe&nbsp;Post-Graduate&nbsp;Certificate&nbsp;Programme&nbsp;in&nbsp;Mobile&nbsp;Computing&nbsp;(PGCP-MC)&nbsp;is&nbsp;targeted&nbsp;towards&nbsp;electronics/computer&nbsp;sciences/IT&nbsp;engineers&nbsp;who&nbsp;wish&nbsp;to&nbsp;venture&nbsp;into&nbsp;the&nbsp;domain&nbsp;of&nbsp;mobile&nbsp;computing.&nbsp;The&nbsp;course&nbsp;aims&nbsp;to&nbsp;groom&nbsp;the&nbsp;students&nbsp;to&nbsp;enable&nbsp;them&nbsp;to&nbsp;work&nbsp;on&nbsp;current&nbsp;technology&nbsp;scenarios&nbsp;as&nbsp;well&nbsp;as&nbsp;prepare&nbsp;them&nbsp;to&nbsp;keep&nbsp;pace&nbsp;with&nbsp;the&nbsp;changing&nbsp;face&nbsp;of&nbsp;technology&nbsp;and&nbsp;requirements&nbsp;of&nbsp;an&nbsp;exponentially&nbsp;growing&nbsp;mobile&nbsp;industry.&nbsp;The&nbsp;entire&nbsp;course&nbsp;syllabus,&nbsp;courseware,&nbsp;teaching&nbsp;methodology&nbsp;and&nbsp;the&nbsp;course&nbsp;delivery&nbsp;have&nbsp;been&nbsp;derived&nbsp;from&nbsp;the&nbsp;rich&nbsp;research&nbsp;and&nbsp;development&nbsp;background&nbsp;of&nbsp;C-DAC.\u003C/span\u003E\u003C/p\u003E",
+      "duration": {
+        "value": 1200,
+        "unit": "hours"
+      },
+      "prerequisites": ["CDAC Common Admmission Test"],
+      "learningOutcomes": [
+        "After completing the course students will be able to acquire the following skills: Design and build advanced native apps on Android and iOS platforms Work with cross-functional teams to define, design, and ship new features Unit-test code for robustness, including edge cases, usability, and general reliability. Identify and correct bottlenecks and fix bugs to maximize development efficiency, continuously discover, evaluate, and implement new technologies.",
+        "Designing and building hybrid mobile apps using React Native, HTML5, CSS and JavaScript web standards.",
+        "Analyze and explain the behavior of programs associated with the fundamental program, create, design, and implement a class based on the characteristics and behaviors of objects. Design and implement components such as: Session, Entity, EJB. Understanding the multi-tier architecture of web-based enterprise applications using Enterprise JavaBeans. Integrating Servlets, JSP with EJB and Database in J2EE application. Understanding Deployment Descriptors and Enterprise Application Deployment.",
+        "How to think creatively, analytically, and abstractly about computational problems."
+      ],
+      "featured": true,
+      "isActive": true,
+      "viewCount": 2839,
+      "createdAt": "2026-04-28T10:43:24.069Z",
+      "updatedAt": "2026-12-29T05:17:48.758Z",
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1777809992895-f730999b.jpg",
+      "shortDescription": "The Postgraduate Certificate Programme in Mobile Computing (PGCP-MC) targets electronics, computer science or IT engineers who wish to enter the field of mobile computing. ",
+      "visibleOn": ["sunbeaminfo.com"]
+    },
+    {
+      "_id": "69f19d63ff50429bb23415d0",
+      "name": "Post Graduate Certificate Programme in Embedded Systems Design (PGCP-ESD)",
+      "slug": "post-graduate-certificate-programme-in-embedded-systems-design-pgcp-esd",
+      "category": {
+        "_id": "69dd18fc28569bcc15982e6c",
+        "slug": "post-graduate-diploma-programmes",
+        "icon": "fa-university",
+        "name": "Post Graduate Diploma Programmes"
+      },
+      "description": "\u003Cp\u003E\u003Cspan style=\"color: rgb(33, 37, 41); background-color: rgb(255, 255, 255);\"\u003EEmbedded&nbsp;systems&nbsp;is&nbsp;a&nbsp;specialized&nbsp;field&nbsp;where&nbsp;engineers&nbsp;need&nbsp;to&nbsp;have&nbsp;good&nbsp;knowledge&nbsp;in&nbsp;hardware&nbsp;and&nbsp;software&nbsp;design.&nbsp;Keeping&nbsp;this&nbsp;aspect&nbsp;in&nbsp;mind,&nbsp;C-DAC&nbsp;has&nbsp;designed&nbsp;this&nbsp;course&nbsp;with&nbsp;equal&nbsp;emphasis&nbsp;on&nbsp;hardware&nbsp;and&nbsp;software,&nbsp;enabling&nbsp;engineers&nbsp;to&nbsp;meet&nbsp;the&nbsp;challenges&nbsp;in&nbsp;designing&nbsp;and&nbsp;developing&nbsp;cutting-edge&nbsp;embedded&nbsp;systems.&nbsp;The&nbsp;objective&nbsp;of&nbsp;this&nbsp;course&nbsp;is&nbsp;to&nbsp;enable&nbsp;students&nbsp;to&nbsp;work&nbsp;on&nbsp;embedded&nbsp;technology&nbsp;scenarios,&nbsp;as&nbsp;well&nbsp;as&nbsp;prepare&nbsp;them&nbsp;to&nbsp;keep&nbsp;pace&nbsp;with&nbsp;the&nbsp;changing&nbsp;face&nbsp;of&nbsp;technology&nbsp;and&nbsp;the&nbsp;requirements&nbsp;of&nbsp;the&nbsp;growing&nbsp;electronics&nbsp;and&nbsp;IT&nbsp;industry.&nbsp;The&nbsp;curriculum&nbsp;has&nbsp;been&nbsp;designed&nbsp;keeping&nbsp;in&nbsp;mind&nbsp;the&nbsp;latest&nbsp;technology&nbsp;in&nbsp;embedded&nbsp;systems&nbsp;as&nbsp;well&nbsp;as&nbsp;the&nbsp;contemporary&nbsp;and&nbsp;future&nbsp;human&nbsp;resource&nbsp;requirements&nbsp;of&nbsp;the&nbsp;ICT&nbsp;industry.&nbsp;The&nbsp;course&nbsp;includes&nbsp;a&nbsp;module&nbsp;on&nbsp;Internet&nbsp;of&nbsp;Things&nbsp;(IoT),&nbsp;specifically&nbsp;focusing&nbsp;on&nbsp;IoT&nbsp;architecture,&nbsp;applications,&nbsp;standards&nbsp;and&nbsp;protocols.\u003C/span\u003E\u003C/p\u003E",
+      "duration": {
+        "value": 1200,
+        "unit": "hours"
+      },
+      "prerequisites": ["C-CAT Syllabus"],
+      "learningOutcomes": [
+        "Candidates will be trained in hardware and firmware design of Embedded System based applications, Internet of Things (IoT), project development and management skills. At the end of the course students will be able to work as System Design Engineers and Embedded Engineers with good knowledge of RT Linux, Microcontroller and Microprocessor based design, Device Drivers and RTOS. Students can start a career as Embedded Developer, Tester and Lead Project Manager after gaining relevant experience."
+      ],
+      "featured": true,
+      "isActive": true,
+      "viewCount": 2374,
+      "createdAt": "2026-04-29T05:55:47.339Z",
+      "updatedAt": "2026-12-29T13:21:55.483Z",
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1777809968334-8f40291d.jpg",
+      "shortDescription": "Keeping in view the increasing use of embedded systems in everyday life and the need for trained human resources in this emerging field, C-DAC launched PGCP-ESD programme for Computer, IT and Electronics Engineers. ",
+      "visibleOn": ["sunbeaminfo.com"]
+    },
+    {
+      "_id": "69f1a0feff50429bb23416e0",
+      "name": "Post Graduate Certificate Programme in Big Data Analytics (PGCP-BDA)",
+      "slug": "post-graduate-certificate-programme-in-big-data-analytics-pgcp-bda",
+      "category": {
+        "_id": "69dd18fc28569bcc15982e6c",
+        "slug": "post-graduate-diploma-programmes",
+        "icon": "fa-university",
+        "name": "Post Graduate Diploma Programmes"
+      },
+      "description": "\u003Cp\u003E&nbsp;This&nbsp;course&nbsp;is&nbsp;suitable&nbsp;for&nbsp;those&nbsp;already&nbsp;working&nbsp;in&nbsp;analytics&nbsp;to&nbsp;enhance&nbsp;their&nbsp;theoretical&nbsp;and&nbsp;conceptual&nbsp;knowledge,&nbsp;as&nbsp;well&nbsp;as&nbsp;those&nbsp;with&nbsp;analytical&nbsp;aptitude&nbsp;who&nbsp;want&nbsp;to&nbsp;start&nbsp;a&nbsp;career&nbsp;in&nbsp;big&nbsp;data&nbsp;analytics&nbsp;across&nbsp;various&nbsp;business&nbsp;sectors.&nbsp;Students&nbsp;will&nbsp;be&nbsp;able&nbsp;to&nbsp;work&nbsp;with&nbsp;big&nbsp;data&nbsp;platforms,&nbsp;analyze&nbsp;various&nbsp;big&nbsp;data&nbsp;analysis&nbsp;techniques&nbsp;for&nbsp;useful&nbsp;business&nbsp;applications,&nbsp;design&nbsp;efficient&nbsp;algorithms&nbsp;for&nbsp;mining&nbsp;data&nbsp;from&nbsp;large&nbsp;volumes,&nbsp;analyze&nbsp;Hadoop&nbsp;and&nbsp;Map&nbsp;Reduce&nbsp;techniques&nbsp;associated&nbsp;with&nbsp;big&nbsp;data&nbsp;analytics,&nbsp;and&nbsp;explore&nbsp;big&nbsp;data&nbsp;applications\u003C/p\u003E\u003Cp\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(33, 37, 41);\"\u003EThe&nbsp;Postgraduate&nbsp;Certificate&nbsp;Programme&nbsp;in&nbsp;Big&nbsp;Data&nbsp;Analytics&nbsp;(PGCP-BDA)&nbsp;blends&nbsp;theory&nbsp;and&nbsp;practical&nbsp;focus&nbsp;on&nbsp;the&nbsp;following:\u003C/span\u003E\u003C/p\u003E\u003Cul\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(33, 37, 41);\"\u003EExplore&nbsp;the&nbsp;fundamental&nbsp;concepts&nbsp;of&nbsp;Big&nbsp;Data&nbsp;Analytics&nbsp;with&nbsp;in-depth&nbsp;knowledge&nbsp;and&nbsp;understanding&nbsp;of&nbsp;the&nbsp;Big&nbsp;Data&nbsp;Analytics&nbsp;domain\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(33, 37, 41);\"\u003EUnderstanding&nbsp;different&nbsp;search&nbsp;methods&nbsp;and&nbsp;visualization&nbsp;techniques&nbsp;and&nbsp;using&nbsp;different&nbsp;techniques&nbsp;for&nbsp;data&nbsp;stream&nbsp;mining\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(33, 37, 41);\"\u003ETo&nbsp;analyze&nbsp;and&nbsp;solve&nbsp;conceptual&nbsp;and&nbsp;practical&nbsp;problems&nbsp;from&nbsp;diverse&nbsp;industries&nbsp;such&nbsp;as&nbsp;government&nbsp;manufacturing,&nbsp;retail,&nbsp;education,&nbsp;banking/finance,&nbsp;healthcare,&nbsp;and&nbsp;pharmaceutical\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(33, 37, 41);\"\u003EUndertake&nbsp;consultancy&nbsp;and&nbsp;industrial&nbsp;projects&nbsp;with&nbsp;significant&nbsp;data&nbsp;analytics&nbsp;component&nbsp;to&nbsp;better&nbsp;understand&nbsp;theoretical&nbsp;concepts&nbsp;from&nbsp;statistics,&nbsp;economics&nbsp;and&nbsp;building&nbsp;future&nbsp;solutions&nbsp;data&nbsp;analytics&nbsp;to&nbsp;impact&nbsp;technological&nbsp;advancements\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(33, 37, 41);\"\u003ETo&nbsp;be&nbsp;prepared&nbsp;to&nbsp;use&nbsp;advanced&nbsp;analytical&nbsp;tools/decision&nbsp;making&nbsp;tools/operational&nbsp;research&nbsp;techniques&nbsp;to&nbsp;analyse&nbsp;complex&nbsp;problems&nbsp;and&nbsp;develop&nbsp;new&nbsp;such&nbsp;techniques&nbsp;for&nbsp;the&nbsp;future.\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(33, 37, 41);\"\u003ETo&nbsp;understand&nbsp;cloud&nbsp;computing,&nbsp;it&nbsp;is&nbsp;important&nbsp;to&nbsp;understand&nbsp;the&nbsp;dynamically&nbsp;changing&nbsp;resources&nbsp;and&nbsp;services&nbsp;that&nbsp;are&nbsp;being&nbsp;accessed&nbsp;and&nbsp;the&nbsp;need&nbsp;for&nbsp;the&nbsp;functioning&nbsp;to&nbsp;be&nbsp;organized.\u003C/span\u003E\u003C/li\u003E\u003C/ul\u003E",
+      "duration": {
+        "value": 1200,
+        "unit": "hours"
+      },
+      "prerequisites": [],
+      "learningOutcomes": [
+        "After completing this course, students will be trained in Statistics and Machine Learning using Python. They will make data driven decisions which provide them a competitive advantage in the market, technologies like Hadoop, Spark, Hive, Machine Learning provides a spring board for AI which makes them ready for Industry 4.0. At the end of the course, students will be able to work as data analysts, data engineers. Studying Big Data will broaden their horizon by surpassing market forecast / predictions for Big Data Analytics."
+      ],
+      "featured": true,
+      "isActive": true,
+      "viewCount": 3674,
+      "createdAt": "2026-04-29T06:11:10.157Z",
+      "updatedAt": "2026-12-29T13:09:20.921Z",
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1777809941908-afc38019.jpg",
+      "shortDescription": "The PGCP-BDA will educate candidates who want to make an impact in the corporate and academic world in the field of Big Data Analytics as Data Scientists and Researchers, Big Data Leads/Investigators/Managers, Business Analysts and Data Visualization Specialists.",
+      "visibleOn": ["sunbeaminfo.com"]
+    },
+    {
+      "_id": "69f1a718ff50429bb234179f",
+      "name": "Post Graduate Certificate Programme in IT Infrastructure, Systems and Security (PGCP-ITISS)",
+      "slug": "post-graduate-certificate-programme-in-it-infrastructure-systems-and-security-pgcp-itiss",
+      "category": {
+        "_id": "69dd18fc28569bcc15982e6c",
+        "slug": "post-graduate-diploma-programmes",
+        "icon": "fa-university",
+        "name": "Post Graduate Diploma Programmes"
+      },
+      "description": "\u003Cp\u003E\u003Cspan style=\"color: rgb(33, 37, 41); background-color: rgb(255, 255, 255);\"\u003EThe&nbsp;objective&nbsp;of&nbsp;this&nbsp;course&nbsp;is&nbsp;to&nbsp;enable&nbsp;students&nbsp;to&nbsp;understand&nbsp;the&nbsp;concepts&nbsp;of&nbsp;network&nbsp;security&nbsp;and&nbsp;learn&nbsp;techniques&nbsp;to&nbsp;detect&nbsp;attacks&nbsp;and&nbsp;secure&nbsp;the&nbsp;network&nbsp;from&nbsp;internal&nbsp;and&nbsp;external&nbsp;attacks.&nbsp;At&nbsp;the&nbsp;end&nbsp;of&nbsp;the&nbsp;course,&nbsp;students&nbsp;will&nbsp;be&nbsp;able&nbsp;to&nbsp;recognize&nbsp;various&nbsp;common&nbsp;security&nbsp;threats&nbsp;and&nbsp;vulnerabilities,&nbsp;understand&nbsp;the&nbsp;principles&nbsp;and&nbsp;practices&nbsp;of&nbsp;cryptographic&nbsp;techniques,&nbsp;identify&nbsp;and&nbsp;analyze&nbsp;security&nbsp;problems&nbsp;specific&nbsp;to&nbsp;a&nbsp;given&nbsp;application,&nbsp;and&nbsp;apply&nbsp;appropriate&nbsp;security&nbsp;techniques&nbsp;to&nbsp;address&nbsp;security&nbsp;issues.\u003C/span\u003E\u003C/p\u003E",
+      "duration": {
+        "value": 1200,
+        "unit": "hours"
+      },
+      "prerequisites": ["CDAC Common Admission Test"],
+      "learningOutcomes": [
+        "The theoretical and practical mix of the Post Graduate Certificate Programme in IT Infrastructure, Systems and Security (PGCP-ITISS) programme has the following focus:  Understanding the concepts of data center management, application security implementation and using various techniques for ethical hacking and cyber forensics Analyzing threat detection techniques, intrusion detection and prevention measures Use advanced tools/decision making instruments/techniques to analyse complex problems and be prepared to develop such new techniques for the future Learning cloud computing, accessing the resources and services needed to function with dynamically changing needs, thereby applying cloud privacy and security concepts to cloud platforms to create a secure cloud environment To analyze and solve conceptual and practical problems from diverse industries such as government manufacturing, retail, education, banking/finance, healthcare, and pharmaceutical Undertake industrial research projects to develop future solutions in the field of information security to impact technological advancement After completing this course, students can work as:  System administrator Network Security Professional Web Security Checker Information Security Analyst"
+      ],
+      "featured": true,
+      "isActive": true,
+      "viewCount": 2354,
+      "createdAt": "2026-04-29T06:37:12.999Z",
+      "updatedAt": "2026-12-29T14:07:17.628Z",
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1777809826711-45d8bd50.jpg",
+      "shortDescription": "The objective of PGCP-ITISS is to train students in the field of Human-Computer Interaction and Cyber ​​and Network Security. ",
+      "visibleOn": ["sunbeaminfo.com"]
+    }
+  ],
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 1,
+    "totalItems": 5,
+    "itemsPerPage": 20,
+    "hasNextPage": false,
+    "hasPrevPage": false
+  }
+}

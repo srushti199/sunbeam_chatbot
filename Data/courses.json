@@ -1,0 +1,979 @@
+{
+  "success": true,
+  "message": "Courses retrieved successfully",
+  "data": [
+    {
+      "_id": "69dd18fc63f6f78345d0f1d7",
+      "name": "AI Engineering Program | Deep Learning & Generative AI (Part II)",
+      "slug": "ai-engineering-program-or-deep-learning-and-generative-ai-part-ii",
+      "category": {
+        "_id": "69dd18cc1a61ea003c322d6d",
+        "name": "SunBeam Certified Courses",
+        "slug": "sunbeam-certified-courses",
+        "icon": "fa-certificate"
+      },
+      "shortDescription": "A comprehensive GenAI course for beginners with basic Python knowledge, covering statistics, ML, deep learning, LLMs, RAG, and fine-tuning.",
+      "description": "\u003Cp\u003ECovers&nbsp;advanced&nbsp;AI&nbsp;(deep&nbsp;learning,&nbsp;LLMs,&nbsp;RAG,&nbsp;LLM&nbsp;fine-tuning).&nbsp;Designed&nbsp;for&nbsp;beginners&nbsp;with&nbsp;basic&nbsp;Python&nbsp;knowledge&nbsp;and&nbsp;taught&nbsp;by&nbsp;industry&nbsp;expert&nbsp;Amit&nbsp;Kulkarni.&nbsp;Provides&nbsp;a&nbsp;&#39;perfect&nbsp;balance&nbsp;of&nbsp;theory&nbsp;and&nbsp;practice&#39;&nbsp;enabling&nbsp;participants&nbsp;to&nbsp;develop&nbsp;practical&nbsp;AI&nbsp;implementation&nbsp;skills.\u003C/p\u003E",
+      "duration": {
+        "value": 50,
+        "unit": "hours"
+      },
+      "prerequisites": ["Basic Python knowledge"],
+      "learningOutcomes": [
+        "Two-part structure: AI Basics (~30 hrs) + AI Advanced (~30 hrs)",
+        "Taught by industry expert and certified AI specialist Amit Kulkarni",
+        "Covers cutting-edge topics: RAG, Agentic RAG, LLM fine-tuning",
+        "Strong balance of theory and practical implementation",
+        "Suitable for complete beginners with basic Python",
+        "AI/ML Engineer",
+        "Generative AI Developer",
+        "NLP Engineer",
+        "LLM Specialist",
+        "Data Scientist",
+        "AI Research Engineer"
+      ],
+      "featured": false,
+      "isActive": true,
+      "viewCount": 2470,
+      "createdAt": "2026-04-13T16:25:32.388Z",
+      "updatedAt": "2026-12-29T11:16:32.993Z",
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1776530732153-f9ee3438.jpg",
+      "visibleOn": ["sunbeaminfo.in"]
+    },
+    {
+      "_id": "69e1ffba867bcec800c69aee",
+      "name": "PreCAT-(Section A + B)",
+      "slug": "precat-section-a-b",
+      "category": {
+        "_id": "69dd18cc1a61ea003c322d68",
+        "name": "Entrance Preparatory Courses",
+        "slug": "entrance-preparatory-courses",
+        "icon": "fa-graduation-cap"
+      },
+      "shortDescription": "A comprehensive preparatory program designed for students eligible for postgraduate certificate program offered by CDAC , covering foundational and advanced computer science concepts.",
+      "description": "\u003Cp\u003EA&nbsp;comprehensive&nbsp;preparatory&nbsp;program&nbsp;designed&nbsp;for&nbsp;students&nbsp;eligible&nbsp;for&nbsp;full-time&nbsp;postgraduate&nbsp;courses.&nbsp;Covers&nbsp;general&nbsp;aptitude&nbsp;(quantitative,&nbsp;reasoning,&nbsp;English),&nbsp;computer&nbsp;fundamentals,&nbsp;C&nbsp;programming,&nbsp;data&nbsp;structures,&nbsp;C++&nbsp;object-oriented&nbsp;concepts,&nbsp;operating&nbsp;systems,&nbsp;networking,&nbsp;big&nbsp;data&nbsp;basics,&nbsp;AI&nbsp;introduction,&nbsp;computer&nbsp;architecture,&nbsp;digital&nbsp;electronics,&nbsp;and&nbsp;microprocessor&nbsp;fundamentals.&nbsp;Prepares&nbsp;students&nbsp;for&nbsp;C-DAC&nbsp;and&nbsp;similar&nbsp;entrance&nbsp;examinations.\u003C/p\u003E",
+      "duration": {
+        "value": 200,
+        "unit": "hours"
+      },
+      "prerequisites": [
+        "Computer Fundamentals ... Students who are eligible for Full-time PGCP Courses offered by CDAC(e.g., B.E., B.Tech, MCA, M.Sc. Computer Science graduates)"
+      ],
+      "learningOutcomes": [
+        "All C-CAT entrance exam topics",
+        "frequently asked topics",
+        "Learn shortcut techniques & smart tricks for Quantitative Aptitude",
+        "tricks to improve speed + accuracy to solve more questions in less time",
+        "reasoning, puzzles, and analytical thinking",
+        "a structured approach to crack complex problems easily",
+        "C-CAT level questions & mock tests",
+        "actual exam pattern and difficulty level",
+        "vocabulary, grammar & comprehension skills",
+        "fundamentals in C Programming & Data Structures",
+        "Understand Operating Systems, Networking & OOP concepts",
+        "being an fresher how to prepare for both exam + industry technical interviews",
+        "Introduction to Big Data & Artificial Intelligence concepts",
+        "latest technology trends"
+      ],
+      "youtubeUrl": "https://www.youtube.com/watch?v=O8kTYRNWnrc",
+      "featured": true,
+      "isActive": true,
+      "viewCount": 6456,
+      "createdAt": "2026-04-17T09:39:06.255Z",
+      "updatedAt": "2026-12-29T13:07:59.570Z",
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1782205072394-38e192ab.jpg",
+      "visibleOn": ["sunbeaminfo.in"]
+    },
+    {
+      "_id": "69e25305867bcec800c6ab4c",
+      "name": "AI Engineering Program",
+      "slug": "ai-engineering-program",
+      "category": {
+        "_id": "69dd18cc1a61ea003c322d6d",
+        "name": "SunBeam Certified Courses",
+        "slug": "sunbeam-certified-courses",
+        "icon": "fa-certificate"
+      },
+      "shortDescription": "",
+      "description": "\u003Cp\u003E\u003Cspan style=\"color: rgb(89, 89, 89); background-color: rgb(255, 255, 255);\"\u003EJoin&nbsp;Amit&nbsp;Kulkarni,&nbsp;an&nbsp;industry&nbsp;expert&nbsp;and&nbsp;certified&nbsp;AI&nbsp;specialist,&nbsp;as&nbsp;he&nbsp;walks&nbsp;you&nbsp;through&nbsp;the&nbsp;Mastering&nbsp;GenAI&nbsp;course&nbsp;at&nbsp;Sunbeam&nbsp;Pune.&nbsp;This&nbsp;program&nbsp;is&nbsp;designed&nbsp;to&nbsp;help&nbsp;you&nbsp;understand,&nbsp;build,&nbsp;and&nbsp;innovate&nbsp;with&nbsp;AI-powered&nbsp;solutions\u003C/span\u003E\u003C/p\u003E",
+      "prerequisites": ["Beginners with basic python knowledge"],
+      "learningOutcomes": [],
+      "featured": false,
+      "isActive": true,
+      "viewCount": 6660,
+      "createdAt": "2026-04-17T15:34:29.690Z",
+      "updatedAt": "2026-12-29T13:55:13.904Z",
+      "duration": {
+        "value": 100,
+        "unit": "hours"
+      },
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1776530683316-06ff6052.jpg",
+      "youtubeUrl": "https://www.youtube.com/watch?v=wqPiSn_Ib1o",
+      "visibleOn": ["sunbeaminfo.in"]
+    },
+    {
+      "_id": "69dd18fc63f6f78345d0f1bc",
+      "name": "CoreJava(Offer till 23 Jan 2027)",
+      "slug": "corejavaoffer-till-23-jan-2027",
+      "category": {
+        "_id": "69dd18cc1a61ea003c322d6d",
+        "name": "SunBeam Certified Courses",
+        "slug": "sunbeam-certified-courses",
+        "icon": "fa-certificate"
+      },
+      "shortDescription": "The Core Java program is designed for students, fresher graduates and working professionals who are seeking to strengthen their Java programming expertise.\nThe course covers Java fundamentals from basics to advanced topics including object-oriented programming, exception handling, functional programming, generics, collections framework, multithreading, file I/O, and reflection. ",
+      "description": "\u003Cp\u003EAn&nbsp;in-depth&nbsp;Core&nbsp;Java&nbsp;training&nbsp;program&nbsp;welcoming&nbsp;students,&nbsp;fresher&nbsp;graduates,&nbsp;and&nbsp;working&nbsp;professionals&nbsp;seeking&nbsp;to&nbsp;strengthen&nbsp;their&nbsp;Java&nbsp;programming&nbsp;expertise.&nbsp;The&nbsp;course&nbsp;covers&nbsp;Java&nbsp;fundamentals&nbsp;through&nbsp;advanced&nbsp;topics&nbsp;including&nbsp;object-oriented&nbsp;programming,&nbsp;exception&nbsp;handling,&nbsp;functional&nbsp;programming,&nbsp;generics,&nbsp;collections&nbsp;framework,&nbsp;multithreading,&nbsp;file&nbsp;I/O,&nbsp;and&nbsp;reflection.&nbsp;Recorded&nbsp;videos&nbsp;accessible&nbsp;for&nbsp;continued&nbsp;learning.\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch3\u003E\u003C/h3\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch2\u003E\u003Cstrong\u003E&nbsp;Who&nbsp;should&nbsp;join&nbsp;this&nbsp;Course?&nbsp;&nbsp;\u003C/strong\u003E\u003C/h2\u003E\u003Cul\u003E\u003Cli\u003EBeginners&nbsp;and&nbsp;students\u003C/li\u003E\u003Cli\u003EFresh&nbsp;Graduates&nbsp;\u003C/li\u003E\u003Cli\u003ETechnical&nbsp;Interview&nbsp;Candidates\u003C/li\u003E\u003Cli\u003EAspiring&nbsp;Backend&nbsp;Developers\u003C/li\u003E\u003Cli\u003EQA&nbsp;&amp;&nbsp;Automation&nbsp;Testers\u003C/li\u003E\u003Cli\u003EAndroid&nbsp;App&nbsp;Developers&nbsp;&nbsp;&nbsp;\u003C/li\u003E\u003Cli\u003EWorking&nbsp;professionals&nbsp;who&nbsp;wants&nbsp;to&nbsp;learn&nbsp;Java\u003C/li\u003E\u003C/ul\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch3\u003E&nbsp;\u003C/h3\u003E\u003Ch3\u003E\u003Cstrong style=\"background-color: rgb(255, 255, 204);\"\u003E🎉Offer:&nbsp;\u003Cs\u003E₹.&nbsp;8900\u003C/s\u003E&nbsp;₹7777/-&nbsp;(Valid&nbsp;till&nbsp;23&nbsp;Jan&nbsp;2027)\u003C/strong\u003E\u003C/h3\u003E\u003Ch2\u003E\u003Cstrong style=\"background-color: rgb(255, 255, 255); color: oklch(0.446 0.03 256.802);\"\u003ERecordings&nbsp;available&nbsp;till&nbsp;17-March-2027\u003C/strong\u003E\u003C/h2\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E",
+      "duration": {
+        "value": 80,
+        "unit": "hours"
+      },
+      "prerequisites": [
+        "Foundational understanding of object-oriented programming principles including classes, objects, overloading, constructors, inheritance, and virtual functions"
+      ],
+      "learningOutcomes": [
+        "Object Oriented Concepts using Java",
+        "Exception Handling",
+        "Generics",
+        "Collection Framework",
+        "Java 8 Features",
+        "Functional Programming",
+        "Stream API 8. File IO",
+        "Multithreading",
+        "Reflection and Annotation",
+        "Basis of Java required for Android, Spring, and Enterprise Java"
+      ],
+      "featured": true,
+      "isActive": true,
+      "viewCount": 1432,
+      "createdAt": "2026-04-13T16:25:32.290Z",
+      "updatedAt": "2026-12-29T11:57:31.651Z",
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1781276225651-c7008947.jpg",
+      "visibleOn": ["sunbeaminfo.in"],
+      "order": 0,
+      "youtubeUrl": "https://youtu.be/SEW_uUm4jn8?si=W3ZSESWyicLGJ9C7"
+    },
+    {
+      "_id": "69dd18fc63f6f78345d0f1c1",
+      "name": "Python(Offer till 23 Jan 2027)",
+      "slug": "pythonoffer-till-23-jan-2027",
+      "category": {
+        "_id": "69dd18cc1a61ea003c322d6d",
+        "name": "SunBeam Certified Courses",
+        "slug": "sunbeam-certified-courses",
+        "icon": "fa-certificate"
+      },
+      "shortDescription": "A 50-hour Python Development course covering fundamentals to backend development and ML foundations, suitable for anyone with any programming background.",
+      "description": "\u003Cp\u003EA&nbsp;comprehensive&nbsp;Python&nbsp;Development&nbsp;course&nbsp;that&nbsp;covers&nbsp;Python&nbsp;from&nbsp;basics&nbsp;to&nbsp;advanced&nbsp;topics&nbsp;including&nbsp;OOP,&nbsp;data&nbsp;handling&nbsp;for&nbsp;ML&nbsp;(NumPy,&nbsp;Pandas),&nbsp;and&nbsp;backend&nbsp;development&nbsp;with&nbsp;Flask/FastAPI.&nbsp;The&nbsp;course&nbsp;establishes&nbsp;groundwork&nbsp;for&nbsp;Machine&nbsp;Learning&nbsp;and&nbsp;Data&nbsp;Science&nbsp;pursuits.&nbsp;Live&nbsp;hands-on&nbsp;instruction&nbsp;with&nbsp;module-end&nbsp;quizzes&nbsp;and&nbsp;Q&amp;A&nbsp;sessions&nbsp;integrated.\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch3\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(34, 34, 34);\"\u003EWho&nbsp;should&nbsp;join&nbsp;this&nbsp;Course?\u003C/span\u003E\u003C/h3\u003E\u003Cul\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(34, 34, 34);\"\u003EAspiring&nbsp;Software&nbsp;Engineers\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(34, 34, 34);\"\u003EBackend&nbsp;Developers\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(34, 34, 34);\"\u003EWorking&nbsp;Professionals&nbsp;Upgrading&nbsp;Their&nbsp;Skillset\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(34, 34, 34);\"\u003EFuture&nbsp;Data&nbsp;Scientists,&nbsp;ML&nbsp;and&nbsp;Data&nbsp;Engineers\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(34, 34, 34);\"\u003EFuture&nbsp;IOT&nbsp;Developers\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(34, 34, 34);\"\u003EFull-Stack&nbsp;Aspirants\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(34, 34, 34);\"\u003EStudents&nbsp;and&nbsp;Fresh&nbsp;Graduates\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(34, 34, 34);\"\u003ETechnical&nbsp;Interview&nbsp;Candidates\u003C/span\u003E\u003C/li\u003E\u003C/ul\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch3\u003E\u003C/h3\u003E\u003Ch3\u003E\u003Cstrong style=\"background-color: rgb(255, 255, 204);\"\u003E🎉Offer:&nbsp;\u003Cs\u003E₹.&nbsp;9100\u003C/s\u003E&nbsp;&nbsp;₹7979/-&nbsp;(Valid&nbsp;till&nbsp;23&nbsp;Jan&nbsp;2027)\u003C/strong\u003E\u003C/h3\u003E\u003Ch2\u003E\u003Cstrong style=\"color: oklch(0.446 0.03 256.802); background-color: rgb(255, 255, 255);\"\u003ERecordings&nbsp;available&nbsp;till&nbsp;18-Mar-2027\u003C/strong\u003E\u003C/h2\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch3\u003E\u003C/h3\u003E",
+      "duration": {
+        "value": 50,
+        "unit": "hours"
+      },
+      "prerequisites": ["Any programming language background"],
+      "learningOutcomes": [
+        "Core & Advanced Python programming",
+        "Python Modular Programming Approach",
+        "Exception Handling and Debugging",
+        "File Handling",
+        "Python standard Libraries",
+        "Object-Oriented Programming",
+        "Data handling in Machine Learning",
+        "Backend development foundation",
+        "Python database connectivity"
+      ],
+      "featured": true,
+      "isActive": true,
+      "viewCount": 1883,
+      "createdAt": "2026-04-13T16:25:32.300Z",
+      "updatedAt": "2026-12-29T13:04:52.055Z",
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1781276275009-a6f69d05.jpg",
+      "visibleOn": ["sunbeaminfo.in"],
+      "order": 0
+    },
+    {
+      "_id": "69dd18fc63f6f78345d0f1c5",
+      "name": "C++(Offer till 26 Jan 2027)",
+      "slug": "coffer-till-26-jan-2027",
+      "category": {
+        "_id": "69dd18cc1a61ea003c322d6d",
+        "name": "SunBeam Certified Courses",
+        "slug": "sunbeam-certified-courses",
+        "icon": "fa-certificate"
+      },
+      "shortDescription": "A 60-hour course on classic C++ teaching OOP concepts, STL, Advanced features and C++ Internals.\nCheck out the offers below.",
+      "description": "\u003Cp\u003EA&nbsp;comprehensive&nbsp;C++&nbsp;training&nbsp;program&nbsp;targeting&nbsp;students,&nbsp;fresher&nbsp;graduates,&nbsp;and&nbsp;working&nbsp;professionals&nbsp;seeking&nbsp;to&nbsp;advance&nbsp;their&nbsp;programming&nbsp;capabilities.&nbsp;The&nbsp;course&nbsp;builds&nbsp;on&nbsp;C&nbsp;programming&nbsp;knowledge&nbsp;to&nbsp;cover&nbsp;all&nbsp;major&nbsp;C++&nbsp;features&nbsp;including&nbsp;object-oriented&nbsp;programming,&nbsp;templates,&nbsp;STL,&nbsp;exception&nbsp;handling,&nbsp;operator&nbsp;overloading,&nbsp;and&nbsp;file&nbsp;I/O.\u003C/p\u003E\u003Ch2\u003E\u003C/h2\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch2\u003E\u003Cstrong style=\"color: oklch(0.21 0.034 264.665); background-color: rgb(255, 255, 255);\"\u003EWho&nbsp;should&nbsp;join&nbsp;this&nbsp;Course?\u003C/strong\u003E\u003C/h2\u003E\u003Cul\u003E\u003Cli\u003EAspiring&nbsp;Game&nbsp;Developers\u003C/li\u003E\u003Cli\u003EModern&nbsp;Embedded&nbsp;Systems&nbsp;Developers\u003C/li\u003E\u003Cli\u003ESystems&nbsp;&amp;&nbsp;Application&nbsp;Programmers\u003C/li\u003E\u003Cli\u003EDevelopers&nbsp;Building&nbsp;High-Performance&nbsp;Applications\u003C/li\u003E\u003Cli\u003EC&nbsp;Developers&nbsp;Moving&nbsp;to&nbsp;C++\u003C/li\u003E\u003Cli\u003EStudents&nbsp;and&nbsp;Fresh&nbsp;Graduates\u003C/li\u003E\u003Cli\u003ETechnical&nbsp;Interview&nbsp;Candidates\u003C/li\u003E\u003C/ul\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch2\u003E\u003Cstrong style=\"background-color: rgb(255, 255, 204);\"\u003E🎉Offer:&nbsp;\u003Cs\u003E₹.&nbsp;8484\u003C/s\u003E&nbsp;₹7575/-&nbsp;(Valid&nbsp;till&nbsp;26&nbsp;Jan&nbsp;2027)\u003C/strong\u003E\u003C/h2\u003E",
+      "duration": {
+        "value": 60,
+        "unit": "hours"
+      },
+      "prerequisites": ["C Programming knowledge required"],
+      "learningOutcomes": [
+        "Core & Advanced C++ programming",
+        "Object-Oriented Design & Programming (OOD & OOP)",
+        "C++ Under the Hood",
+        "Memory Management",
+        "Exception Handling",
+        "STL Containers & Algorithms",
+        "File Handling",
+        "Operator Overloading",
+        "Standard C++ Practices"
+      ],
+      "featured": true,
+      "isActive": true,
+      "viewCount": 1656,
+      "createdAt": "2026-04-13T16:25:32.326Z",
+      "updatedAt": "2026-12-29T06:50:40.918Z",
+      "order": 0,
+      "visibleOn": ["sunbeaminfo.in"],
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1781276334214-b35f8878.jpg",
+      "youtubeUrl": "https://youtu.be/2r4RWjefMVg"
+    },
+    {
+      "_id": "69dd18fc63f6f78345d0f1ca",
+      "name": "Data Structures and Algorithms Using CPP (Offer till 26 Jan 2027)",
+      "slug": "data-structures-and-algorithms-using-cpp-offer-till-26-jan-2027",
+      "category": {
+        "_id": "69dd18cc1a61ea003c322d6d",
+        "name": "SunBeam Certified Courses",
+        "slug": "sunbeam-certified-courses",
+        "icon": "fa-certificate"
+      },
+      "shortDescription": "A 60-hour DSA course using Java with live coding, covering linked lists, trees, graphs, sorting algorithms, and interview preparation.",
+      "description": "\u003Cp\u003EA&nbsp;comprehensive&nbsp;Data&nbsp;Structures&nbsp;and&nbsp;Algorithms&nbsp;course&nbsp;using&nbsp;CPP&nbsp;that&nbsp;prepares&nbsp;students&nbsp;and&nbsp;professionals&nbsp;for&nbsp;technical&nbsp;interviews&nbsp;and&nbsp;competitive&nbsp;programming.&nbsp;Features&nbsp;live&nbsp;coding&nbsp;sessions&nbsp;with&nbsp;instructors&nbsp;and&nbsp;line-by-line&nbsp;CPP&nbsp;implementations,&nbsp;supplemented&nbsp;by&nbsp;Java&nbsp;and&nbsp;Python&nbsp;code&nbsp;samples.&nbsp;Covers&nbsp;foundational&nbsp;to&nbsp;advanced&nbsp;data&nbsp;structures&nbsp;and&nbsp;algorithms&nbsp;with&nbsp;complexity&nbsp;analysis&nbsp;throughout.\u003C/p\u003E\u003Ch3\u003E\u003C/h3\u003E\u003Ch2\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255);\"\u003EWho&nbsp;should&nbsp;join&nbsp;this&nbsp;Course?\u003C/span\u003E\u003C/h2\u003E\u003Cul\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);\"\u003EEngineering&nbsp;Students&nbsp;Preparing&nbsp;for&nbsp;Placements\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);\"\u003E&nbsp;Fresh&nbsp;Graduates&nbsp;Seeking&nbsp;Software&nbsp;Development&nbsp;Roles\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);\"\u003E&nbsp;Competitive&nbsp;Programming&nbsp;Enthusiasts\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);\"\u003E&nbsp;Developers&nbsp;Looking&nbsp;to&nbsp;Strengthen&nbsp;Problem-Solving&nbsp;Skills\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);\"\u003E&nbsp;Candidates&nbsp;Preparing&nbsp;for&nbsp;Technical&nbsp;Interviews\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);\"\u003E&nbsp;Aspiring&nbsp;Software&nbsp;Engineers&nbsp;and&nbsp;Back&nbsp;end&nbsp;Developers\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);\"\u003E&nbsp;Professionals&nbsp;Revisiting&nbsp;Core&nbsp;Computer&nbsp;Science&nbsp;Concepts\u003C/span\u003E\u003C/li\u003E\u003C/ul\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch2\u003E\u003Cstrong style=\"background-color: rgb(255, 255, 204);\"\u003E🎉Offer:&nbsp;\u003Cs\u003E₹.&nbsp;7979\u003C/s\u003E&nbsp;₹6996&nbsp;(Valid&nbsp;till&nbsp;26&nbsp;Jan&nbsp;2027)\u003C/strong\u003E\u003C/h2\u003E\u003Ch2\u003E\u003Cstrong style=\"color: oklch(0.446 0.03 256.802); background-color: rgb(255, 255, 255);\"\u003ERecordings&nbsp;available&nbsp;till&nbsp;19-Mar-2027\u003C/strong\u003E\u003C/h2\u003E\u003Cp\u003E\u003C/p\u003E",
+      "duration": {
+        "value": 60,
+        "unit": "hours"
+      },
+      "prerequisites": [
+        "Java programming knowledge including classes, objects, generics, and Java collections (ArrayList)"
+      ],
+      "learningOutcomes": [
+        "Time and Space Complexity Analysis",
+        "Algorithm Design Techniques",
+        "Searching And Sorting Algorithms",
+        "Recursion",
+        "Hashing Techniques",
+        "Stack, Queue and Linked List",
+        "Tree, Graph and Heap",
+        "Problem Solving Techniques",
+        "Competitive and Interview Questions"
+      ],
+      "featured": true,
+      "isActive": true,
+      "viewCount": 1301,
+      "createdAt": "2026-04-13T16:25:32.333Z",
+      "updatedAt": "2026-12-29T11:58:52.421Z",
+      "order": 0,
+      "visibleOn": ["sunbeaminfo.in"],
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1781276318062-5e7918e9.jpg",
+      "youtubeUrl": "https://www.youtube.com/watch?v=mrgUGGoZ3U4"
+    },
+    {
+      "_id": "69dd18fc63f6f78345d0f1ed",
+      "name": "Aptitude(Offer till 2 Feb 2027)",
+      "slug": "aptitudeoffer-till-2-feb-2027",
+      "category": {
+        "_id": "69dd18cc1a61ea003c322d6d",
+        "name": "SunBeam Certified Courses",
+        "slug": "sunbeam-certified-courses",
+        "icon": "fa-certificate"
+      },
+      "shortDescription": "A 30-hour aptitude preparation course covering quantitative skills, reasoning, and English for competitive exams and campus placements.",
+      "description": "\u003Cp\u003EA&nbsp;focused&nbsp;aptitude&nbsp;course&nbsp;designed&nbsp;for&nbsp;students&nbsp;and&nbsp;fresher&nbsp;professionals&nbsp;preparing&nbsp;for&nbsp;competitive&nbsp;exams&nbsp;and&nbsp;campus&nbsp;placements.&nbsp;Covers&nbsp;English&nbsp;grammar&nbsp;and&nbsp;comprehension,&nbsp;logical&nbsp;reasoning,&nbsp;and&nbsp;quantitative&nbsp;aptitude&nbsp;including&nbsp;number&nbsp;theory,&nbsp;algebra,&nbsp;probability,&nbsp;permutations/combinations,&nbsp;and&nbsp;more.&nbsp;Includes&nbsp;a&nbsp;test&nbsp;series&nbsp;for&nbsp;practice&nbsp;and&nbsp;evaluation.\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch2\u003E\u003Cstrong style=\"background-color: rgb(255, 255, 204);\"\u003E🎉Offer:&nbsp;\u003Cs\u003E₹.&nbsp;4444\u003C/s\u003E&nbsp;₹.3838/-&nbsp;(Valid&nbsp;till&nbsp;2&nbsp;Feb&nbsp;2027)\u003C/strong\u003E\u003C/h2\u003E\u003Ch2\u003E\u003Cstrong style=\"color: oklch(0.446 0.03 256.802); background-color: rgb(255, 255, 255);\"\u003ERecordings&nbsp;available&nbsp;till&nbsp;19-Mar-2027\u003C/strong\u003E\u003C/h2\u003E\u003Cp\u003E\u003C/p\u003E",
+      "duration": {
+        "value": 30,
+        "unit": "hours"
+      },
+      "prerequisites": [
+        "Students and freshers preparing for competitive exams or campus placements"
+      ],
+      "learningOutcomes": [
+        "Test series included for practice",
+        "Covers all major aptitude exam categories",
+        "Preparation for campus placement aptitude tests",
+        "Competitive examination preparation (C-CAT, GATE, TCS, Infosys, Wipro placement tests)"
+      ],
+      "featured": true,
+      "isActive": true,
+      "viewCount": 583,
+      "createdAt": "2026-04-13T16:25:32.458Z",
+      "updatedAt": "2026-12-29T12:00:15.766Z",
+      "order": 0,
+      "visibleOn": ["sunbeaminfo.in"],
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1781276297690-0795fdc2.jpg"
+    },
+    {
+      "_id": "69dd18fc63f6f78345d0f1f1",
+      "name": "Generative AI Internship",
+      "slug": "generative-ai-internship",
+      "category": {
+        "_id": "69dd18cc1a61ea003c322d73",
+        "name": "Internship Programs",
+        "slug": "internship-programs",
+        "icon": "fa-laptop-code"
+      },
+      "shortDescription": "Hands-on internship creating intelligent LLM applications using Python, LangChain, Ollama, and Streamlit at Sunbeam Hinjawadi campus.",
+      "description": "\u003Cp\u003EA&nbsp;project-based&nbsp;internship&nbsp;program&nbsp;focused&nbsp;on&nbsp;building&nbsp;intelligent&nbsp;applications&nbsp;with&nbsp;Large&nbsp;Language&nbsp;Models.&nbsp;Students&nbsp;work&nbsp;on&nbsp;real&nbsp;mini&nbsp;projects&nbsp;using&nbsp;advanced&nbsp;Python,&nbsp;LLM&nbsp;models,&nbsp;Ollama,&nbsp;LangChain,&nbsp;and&nbsp;Streamlit.&nbsp;Available&nbsp;in&nbsp;1-month,&nbsp;2-month,&nbsp;and&nbsp;6-month&nbsp;durations.&nbsp;Features&nbsp;Zoom-based&nbsp;evaluations&nbsp;and&nbsp;a&nbsp;Project&nbsp;Evaluation&nbsp;Report&nbsp;shared&nbsp;with&nbsp;colleges.\u003C/p\u003E",
+      "duration": {
+        "value": 1,
+        "unit": "months"
+      },
+      "prerequisites": ["Python and Database knowledge"],
+      "learningOutcomes": [
+        "Hands-on LLM application development",
+        "Multiple duration options",
+        "Project Evaluation Report for colleges",
+        "Expert mentorship",
+        "Completion certificate",
+        "Location: Hinjawadi, Pune",
+        "Generative AI Developer",
+        "LLM Application Developer",
+        "AI Engineer"
+      ],
+      "featured": true,
+      "isActive": true,
+      "viewCount": 715,
+      "createdAt": "2026-04-13T16:25:32.463Z",
+      "updatedAt": "2026-12-29T12:50:33.389Z",
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1780384617761-7162c96f.jpg",
+      "youtubeUrl": "https://youtube.com/shorts/ISt_jPr9bO4?si=f96QrSkaS5bBZEst",
+      "visibleOn": ["sunbeaminfo.in"],
+      "order": 0
+    },
+    {
+      "_id": "69dd18fc63f6f78345d0f1f4",
+      "name": "MERN Internship",
+      "slug": "mern-internship",
+      "category": {
+        "_id": "69dd18cc1a61ea003c322d73",
+        "name": "Internship Programs",
+        "slug": "internship-programs",
+        "icon": "fa-laptop-code"
+      },
+      "shortDescription": "Internship program building web applications with Node.js, Express REST services, jQuery, and advanced SQL at Hinjawadi and Karad campuses.",
+      "description": "\u003Cp\u003EA&nbsp;hands-on&nbsp;internship&nbsp;developing&nbsp;web&nbsp;applications&nbsp;using&nbsp;Node.js&nbsp;and&nbsp;the&nbsp;REST&nbsp;architecture.&nbsp;Students&nbsp;learn&nbsp;Node.js,&nbsp;Express&nbsp;REST&nbsp;services,&nbsp;jQuery,&nbsp;and&nbsp;advanced&nbsp;SQL&nbsp;through&nbsp;real&nbsp;project&nbsp;work.&nbsp;Available&nbsp;in&nbsp;1-month,&nbsp;2-month,&nbsp;and&nbsp;6-month&nbsp;durations&nbsp;at&nbsp;Hinjawadi&nbsp;and&nbsp;Karad&nbsp;campuses.\u003C/p\u003E",
+      "duration": {
+        "value": 1,
+        "unit": "months"
+      },
+      "prerequisites": ["HTML, JavaScript, CSS, and basic SQL knowledge"],
+      "learningOutcomes": [
+        "Project-based learning",
+        "REST API development",
+        "Completion certificate and Project Evaluation Report",
+        "Expert mentorship",
+        "Node.js Developer",
+        "Backend Web Developer",
+        "Full-Stack Developer (entry level)"
+      ],
+      "featured": false,
+      "isActive": true,
+      "viewCount": 378,
+      "createdAt": "2026-04-13T16:25:32.469Z",
+      "updatedAt": "2026-12-29T09:40:04.129Z",
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1776531988057-0f11abcf.jpg",
+      "youtubeUrl": "https://youtube.com/shorts/ISt_jPr9bO4?si=f96QrSkaS5bBZEst",
+      "visibleOn": ["sunbeaminfo.in"],
+      "order": 0
+    },
+    {
+      "_id": "69dd18fc63f6f78345d0f1f7",
+      "name": "Machine Learning Internship(Data Science)",
+      "slug": "machine-learning-internshipdata-science",
+      "category": {
+        "_id": "69dd18cc1a61ea003c322d73",
+        "name": "Internship Programs",
+        "slug": "internship-programs",
+        "icon": "fa-laptop-code"
+      },
+      "shortDescription": "Internship exploring and visualizing data and building ML models using Python, advanced ML techniques, Power BI, and Flask at Hinjawadi campus.",
+      "description": "\u003Cp\u003EA&nbsp;project-based&nbsp;Machine&nbsp;Learning&nbsp;internship&nbsp;where&nbsp;students&nbsp;explore&nbsp;and&nbsp;visualize&nbsp;data,&nbsp;build&nbsp;and&nbsp;evaluate&nbsp;ML&nbsp;models,&nbsp;and&nbsp;deploy&nbsp;them&nbsp;using&nbsp;Flask.&nbsp;Uses&nbsp;advanced&nbsp;Python,&nbsp;ML&nbsp;models,&nbsp;Power&nbsp;BI&nbsp;for&nbsp;visualization,&nbsp;and&nbsp;Flask&nbsp;for&nbsp;deployment.&nbsp;Available&nbsp;in&nbsp;multiple&nbsp;durations&nbsp;at&nbsp;Hinjawadi.\u003C/p\u003E",
+      "duration": {
+        "value": 1,
+        "unit": "months"
+      },
+      "prerequisites": ["Python knowledge"],
+      "learningOutcomes": [
+        "Real ML project development",
+        "Data visualization with Power BI",
+        "Model deployment with Flask",
+        "Location: Hinjawadi, Pune",
+        "Completion certificate and evaluation report",
+        "ML Engineer (entry level)",
+        "Data Analyst",
+        "Data Science Associate"
+      ],
+      "featured": true,
+      "isActive": true,
+      "viewCount": 540,
+      "createdAt": "2026-04-13T16:25:32.474Z",
+      "updatedAt": "2026-12-29T07:17:22.123Z",
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1776531967041-96ccacd2.jpg",
+      "visibleOn": ["sunbeaminfo.in"],
+      "order": 0
+    },
+    {
+      "_id": "69dd18fc63f6f78345d0f1fa",
+      "name": "Core Java Internship",
+      "slug": "core-java-internship",
+      "category": {
+        "_id": "69dd18cc1a61ea003c322d73",
+        "name": "Internship Programs",
+        "slug": "internship-programs",
+        "icon": "fa-laptop-code"
+      },
+      "shortDescription": "Internship building desktop applications with GUI using Java, Collections, File I/O at Hinjawadi, Market Yard, and Karad campuses.",
+      "description": "\u003Cp\u003EA&nbsp;Java&nbsp;internship&nbsp;program&nbsp;focused&nbsp;on&nbsp;developing&nbsp;desktop&nbsp;GUI&nbsp;applications.&nbsp;Students&nbsp;strengthen&nbsp;their&nbsp;Java&nbsp;skills&nbsp;by&nbsp;building&nbsp;real&nbsp;applications&nbsp;using&nbsp;Java&nbsp;Collections,&nbsp;File&nbsp;I/O,&nbsp;and&nbsp;GUI&nbsp;programming&nbsp;frameworks.&nbsp;Available&nbsp;at&nbsp;three&nbsp;campuses:&nbsp;Hinjawadi,&nbsp;Market&nbsp;Yard&nbsp;(Pune),&nbsp;and&nbsp;Karad.\u003C/p\u003E",
+      "duration": {
+        "value": 1,
+        "unit": "months"
+      },
+      "prerequisites": ["Basic Java knowledge"],
+      "learningOutcomes": [
+        "Desktop GUI application development",
+        "Available at 3 campus locations",
+        "Hands-on project experience",
+        "Completion certificate and evaluation report",
+        "Java Developer (entry level)",
+        "Desktop Application Developer"
+      ],
+      "featured": false,
+      "isActive": true,
+      "viewCount": 346,
+      "createdAt": "2026-04-13T16:25:32.480Z",
+      "updatedAt": "2026-12-29T05:16:08.999Z",
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1776531936711-2b8b45e4.jpg",
+      "youtubeUrl": "https://youtube.com/shorts/ISt_jPr9bO4?si=f96QrSkaS5bBZEst",
+      "visibleOn": ["sunbeaminfo.in"],
+      "order": 0
+    },
+    {
+      "_id": "69dd18fc63f6f78345d0f1fd",
+      "name": "Python Web Development Internship",
+      "slug": "python-web-development-internship",
+      "category": {
+        "_id": "69dd18cc1a61ea003c322d73",
+        "name": "Internship Programs",
+        "slug": "internship-programs",
+        "icon": "fa-laptop-code"
+      },
+      "shortDescription": "Internship building Flask-based web applications with REST services and database connectivity at Hinjawadi campus.",
+      "description": "\u003Cp\u003EA&nbsp;Python&nbsp;web&nbsp;development&nbsp;internship&nbsp;where&nbsp;students&nbsp;build&nbsp;web&nbsp;applications&nbsp;using&nbsp;Flask,&nbsp;connect&nbsp;to&nbsp;databases,&nbsp;and&nbsp;build&nbsp;REST&nbsp;services.&nbsp;Uses&nbsp;Python,&nbsp;Flask,&nbsp;database&nbsp;connectivity,&nbsp;and&nbsp;REST&nbsp;service&nbsp;patterns.&nbsp;Available&nbsp;at&nbsp;Hinjawadi&nbsp;campus.\u003C/p\u003E",
+      "duration": {
+        "value": 1,
+        "unit": "months"
+      },
+      "prerequisites": ["Python, HTML, JavaScript, CSS, and basic SQL knowledge"],
+      "learningOutcomes": [
+        "Flask-based web application development",
+        "REST service implementation",
+        "Database connectivity",
+        "Location: Hinjawadi, Pune",
+        "Python Web Developer",
+        "Backend Developer",
+        "Flask Developer"
+      ],
+      "featured": false,
+      "isActive": true,
+      "viewCount": 279,
+      "createdAt": "2026-04-13T16:25:32.487Z",
+      "updatedAt": "2026-12-29T07:27:12.260Z",
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1776531882816-b1ad8450.jpg",
+      "visibleOn": ["sunbeaminfo.in"],
+      "order": 0
+    },
+    {
+      "_id": "69dd18fc63f6f78345d0f206",
+      "name": "C Programming Internship",
+      "slug": "c-programming-internship",
+      "category": {
+        "_id": "69dd18cc1a61ea003c322d73",
+        "name": "Internship Programs",
+        "slug": "internship-programs",
+        "icon": "fa-laptop-code"
+      },
+      "shortDescription": "Internship building system applications with GUI using C, structs, File I/O at Hinjawadi and Market Yard campuses.",
+      "description": "\u003Cp\u003EA&nbsp;C&nbsp;programming&nbsp;internship&nbsp;focused&nbsp;on&nbsp;developing&nbsp;system&nbsp;applications&nbsp;with&nbsp;graphical&nbsp;user&nbsp;interfaces.&nbsp;Students&nbsp;work&nbsp;with&nbsp;advanced&nbsp;C&nbsp;concepts&nbsp;including&nbsp;structs,&nbsp;File&nbsp;I/O,&nbsp;and&nbsp;GUI&nbsp;programming.&nbsp;Available&nbsp;at&nbsp;Hinjawadi&nbsp;and&nbsp;Market&nbsp;Yard&nbsp;campuses.\u003C/p\u003E",
+      "duration": {
+        "value": 1,
+        "unit": "months"
+      },
+      "prerequisites": ["Basic C programming knowledge", null],
+      "learningOutcomes": [
+        "structs and File IO revision",
+        "Sorting & Searching algorithms",
+        "Application Development"
+      ],
+      "featured": false,
+      "isActive": true,
+      "viewCount": 133,
+      "createdAt": "2026-04-13T16:25:32.500Z",
+      "updatedAt": "2026-12-21T12:29:00.152Z",
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1776531908814-7ebe1804.jpg",
+      "visibleOn": ["sunbeaminfo.in"],
+      "order": 0
+    },
+    {
+      "_id": "69dd18fc63f6f78345d0f209",
+      "name": "Cybersecurity Internship",
+      "slug": "cybersecurity-internship",
+      "category": {
+        "_id": "69dd18cc1a61ea003c322d73",
+        "name": "Internship Programs",
+        "slug": "internship-programs",
+        "icon": "fa-laptop-code"
+      },
+      "shortDescription": "Internship building secure IT infrastructure covering network services, firewalls, certificates, and intrusion detection at Hinjawadi campus.",
+      "description": "\u003Cp\u003EA&nbsp;cybersecurity&nbsp;internship&nbsp;where&nbsp;students&nbsp;set&nbsp;up&nbsp;and&nbsp;secure&nbsp;IT&nbsp;infrastructure&nbsp;using&nbsp;industry-standard&nbsp;tools&nbsp;and&nbsp;techniques.&nbsp;Covers&nbsp;network&nbsp;services,&nbsp;firewalls,&nbsp;digital&nbsp;certificates,&nbsp;and&nbsp;intrusion&nbsp;detection&nbsp;systems.&nbsp;Available&nbsp;at&nbsp;Hinjawadi&nbsp;campus.\u003C/p\u003E",
+      "duration": {
+        "value": 1,
+        "unit": "months"
+      },
+      "prerequisites": ["Networking and Linux basics"],
+      "learningOutcomes": [
+        "Hands-on security infrastructure setup",
+        "Industry-relevant practical skills",
+        "Cybersecurity Analyst",
+        "Network Security Engineer",
+        "Security Operations Center (SOC) Analyst"
+      ],
+      "featured": false,
+      "isActive": true,
+      "viewCount": 272,
+      "createdAt": "2026-04-13T16:25:32.504Z",
+      "updatedAt": "2026-12-29T13:58:48.562Z",
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1776531474094-a2b3fb58.jpg",
+      "youtubeUrl": "https://youtube.com/shorts/ISt_jPr9bO4?si=f96QrSkaS5bBZEst",
+      "visibleOn": ["sunbeaminfo.in"],
+      "order": 0
+    },
+    {
+      "_id": "69dd18fc63f6f78345d0f20c",
+      "name": "ARM Microcontroller Internship",
+      "slug": "arm-microcontroller-internship",
+      "category": {
+        "_id": "69dd18cc1a61ea003c322d73",
+        "name": "Internship Programs",
+        "slug": "internship-programs",
+        "icon": "fa-laptop-code"
+      },
+      "shortDescription": "Internship developing embedded firmware for ARM Cortex-M microcontrollers with communication protocols at Hinjawadi campus.",
+      "description": "\u003Cp\u003EAn&nbsp;embedded&nbsp;systems&nbsp;internship&nbsp;focused&nbsp;on&nbsp;ARM&nbsp;Cortex-M&nbsp;microcontroller&nbsp;programming.&nbsp;Students&nbsp;develop&nbsp;firmware,&nbsp;work&nbsp;with&nbsp;communication&nbsp;protocols,&nbsp;and&nbsp;build&nbsp;embedded&nbsp;projects.&nbsp;Available&nbsp;at&nbsp;Hinjawadi&nbsp;campus.\u003C/p\u003E",
+      "duration": {
+        "value": 1,
+        "unit": "months"
+      },
+      "prerequisites": ["C programming and basic electronics knowledge"],
+      "learningOutcomes": [
+        "ARM Cortex-M programming",
+        "Communication protocols",
+        "Location: Hinjawadi, Pune",
+        "Embedded systems project",
+        "Embedded Systems Engineer",
+        "Firmware Developer",
+        "IoT Developer"
+      ],
+      "featured": false,
+      "isActive": true,
+      "viewCount": 154,
+      "createdAt": "2026-04-13T16:25:32.508Z",
+      "updatedAt": "2026-12-28T15:56:57.509Z",
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1776531457255-029a4407.jpg",
+      "visibleOn": ["sunbeaminfo.in"],
+      "order": 0
+    },
+    {
+      "_id": "69e2194b867bcec800c6a646",
+      "name": "Internet of Things Internship",
+      "slug": "internet-of-things-internship",
+      "category": {
+        "_id": "69dd18cc1a61ea003c322d73",
+        "name": "Internship Programs",
+        "slug": "internship-programs",
+        "icon": "fa-laptop-code"
+      },
+      "shortDescription": "IoT Application Development using Embedded devices and Cloud services\n",
+      "description": "\u003Cp\u003EIoT&nbsp;Application&nbsp;Development&nbsp;using&nbsp;Embedded&nbsp;devices&nbsp;and&nbsp;Cloud&nbsp;services\u003C/p\u003E",
+      "duration": {
+        "value": 1,
+        "unit": "months"
+      },
+      "prerequisites": [
+        "C Programming: Basic syntax, data types, control structures, functions, pointers, arrays, and structures •Basic Electronics: Understanding of voltage, current, resistance, basic circuit design, digital logic, and sensor fundamentals"
+      ],
+      "learningOutcomes": [
+        "Participants will be able to design, develop, and deploy complete IoT applications integrating embedded devices with backend application, deploy on cloud, and work effectively in collaborative development environments."
+      ],
+      "youtubeUrl": "https://youtube.com/shorts/ISt_jPr9bO4?si=f96QrSkaS5bBZEst",
+      "featured": false,
+      "isActive": true,
+      "viewCount": 200,
+      "createdAt": "2026-04-17T11:28:11.395Z",
+      "updatedAt": "2026-12-29T07:17:52.816Z",
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1776531855389-c9c21c69.jpg",
+      "visibleOn": ["sunbeaminfo.in"],
+      "order": 0
+    },
+    {
+      "_id": "69f9b8f26236cefe8df2b5f5",
+      "name": "PreCAT Crash Course(Preparatory Course for Entrance Exam)",
+      "slug": "precat-crash-coursepreparatory-course-for-entrance-exam",
+      "category": {
+        "_id": "69dd18cc1a61ea003c322d68",
+        "name": "Entrance Preparatory Courses",
+        "slug": "entrance-preparatory-courses",
+        "icon": "fa-graduation-cap"
+      },
+      "shortDescription": "",
+      "description": "\u003Cp\u003EPre-CAT&nbsp;Crash&nbsp;Course&nbsp;is&nbsp;of&nbsp;80&nbsp;hrs&nbsp;batch\u003C/p\u003E",
+      "duration": {
+        "value": 80,
+        "unit": "hours"
+      },
+      "prerequisites": [
+        "Computer Fundamentals ... Students who are eligible for Full-time PGCP Courses offered by CDAC(e.g., B.E., B.Tech, MCA, M.Sc. Computer Science graduates)"
+      ],
+      "learningOutcomes": [],
+      "featured": false,
+      "isActive": true,
+      "viewCount": 2892,
+      "visibleOn": ["sunbeaminfo.in"],
+      "createdAt": "2026-05-05T09:31:30.828Z",
+      "updatedAt": "2026-12-29T09:41:12.711Z",
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1782728410415-966f1c80.jpg",
+      "order": 0
+    },
+    {
+      "_id": "6a0abd76e8db6d68c75f2ca2",
+      "name": "PreCAT-Aptitude(Section A)",
+      "slug": "precat-aptitudesection-a",
+      "category": {
+        "_id": "69dd18cc1a61ea003c322d68",
+        "name": "Entrance Preparatory Courses",
+        "slug": "entrance-preparatory-courses",
+        "icon": "fa-graduation-cap"
+      },
+      "shortDescription": "A 28-hour intensive Pre-CAT Aptitude Batch designed to build strong fundamentals in Quantitative Aptitude, Reasoning, English, and Computer Concepts—helping students boost problem-solving speed and accuracy for competitive exams.",
+      "description": "\u003Cp\u003EThis&nbsp;\u003Cstrong\u003E28-hour&nbsp;Pre-CAT&nbsp;Aptitude&nbsp;Batch\u003C/strong\u003E&nbsp;is&nbsp;a&nbsp;structured&nbsp;and&nbsp;result-oriented&nbsp;training&nbsp;program&nbsp;aimed&nbsp;at&nbsp;preparing&nbsp;students&nbsp;for&nbsp;entrance&nbsp;exams&nbsp;and&nbsp;placement&nbsp;tests.&nbsp;The&nbsp;course&nbsp;covers&nbsp;all&nbsp;major&nbsp;aptitude&nbsp;sections&nbsp;including&nbsp;\u003Cstrong\u003EQuantitative&nbsp;Aptitude,&nbsp;Logical&nbsp;Reasoning,&nbsp;English,&nbsp;and&nbsp;Computer&nbsp;Fundamentals\u003C/strong\u003E.\u003C/p\u003E\u003Cp\u003EStudents&nbsp;will&nbsp;learn&nbsp;key&nbsp;concepts&nbsp;such&nbsp;as&nbsp;\u003Cstrong\u003Epercentages,&nbsp;profit&nbsp;&amp;&nbsp;loss,&nbsp;time&nbsp;&amp;&nbsp;work,&nbsp;probability,&nbsp;puzzles,&nbsp;coding-decoding,&nbsp;reading&nbsp;comprehension,&nbsp;grammar,&nbsp;and&nbsp;programming&nbsp;basics\u003C/strong\u003E.&nbsp;The&nbsp;program&nbsp;focuses&nbsp;on&nbsp;\u003Cstrong\u003Econcept&nbsp;clarity,&nbsp;shortcut&nbsp;techniques,&nbsp;and&nbsp;real&nbsp;exam-level&nbsp;practice&nbsp;questions\u003C/strong\u003E.\u003C/p\u003E\u003Cp\u003EWith&nbsp;a&nbsp;blend&nbsp;of&nbsp;\u003Cstrong\u003Etheory,&nbsp;problem-solving&nbsp;sessions,&nbsp;and&nbsp;practice&nbsp;tests\u003C/strong\u003E,&nbsp;this&nbsp;batch&nbsp;ensures&nbsp;students&nbsp;develop&nbsp;\u003Cstrong\u003Espeed,&nbsp;accuracy,&nbsp;and&nbsp;confidence\u003C/strong\u003E&nbsp;required&nbsp;to&nbsp;excel&nbsp;in&nbsp;competitive&nbsp;exams&nbsp;like&nbsp;C-DAC,&nbsp;placements,&nbsp;and&nbsp;other&nbsp;aptitude-based&nbsp;assessments.\u003C/p\u003E",
+      "duration": {
+        "value": 28,
+        "unit": "hours"
+      },
+      "prerequisites": [
+        "Students who are eligible for Full-time PGCP Courses offered by CDAC(e.g., B.E., B.Tech, MCA, M.Sc. Computer Science graduates)"
+      ],
+      "learningOutcomes": [
+        "All C-CAT entrance exam topics of Section -A - Aptitude",
+        "frequently asked topics",
+        "Learn shortcut",
+        "techniques & smart tricks for Quantitative Aptitude",
+        "tricks to improve speed + accuracy to solve more questions in less time",
+        "reasoning, puzzles, and analytical thinking",
+        "a structured approach to crack complex problems easily",
+        "C-CAT level questions & mock tests",
+        "actual exam pattern and difficulty level",
+        "vocabulary, grammar & comprehension skills",
+        "being an fresher how to prepare for exam"
+      ],
+      "featured": true,
+      "isActive": true,
+      "viewCount": 981,
+      "visibleOn": ["sunbeaminfo.in"],
+      "createdAt": "2026-05-18T07:19:18.717Z",
+      "updatedAt": "2026-12-29T05:27:12.229Z",
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1782205019326-61807368.jpg",
+      "order": 0
+    },
+    {
+      "_id": "6a0ac13fe8db6d68c75f2e27",
+      "name": "Mastering MCQ for C-CAT & MNC Interviews",
+      "slug": "mastering-mcq-for-c-cat-and-mnc-interviews",
+      "category": {
+        "_id": "69dd18cc1a61ea003c322d68",
+        "name": "Entrance Preparatory Courses",
+        "slug": "entrance-preparatory-courses",
+        "icon": "fa-graduation-cap"
+      },
+      "shortDescription": "A 30-hour intensive MCQ-based preparation program for C-DAC CAT, focused on solving exam-level questions with detailed explanations to boost accuracy, speed, and conceptual clarity.",
+      "description": "\u003Cp\u003EThis&nbsp;\u003Cstrong\u003E30-hour&nbsp;C-DAC&nbsp;CAT&nbsp;Preparation&nbsp;Program\u003C/strong\u003E&nbsp;is&nbsp;specially&nbsp;designed&nbsp;to&nbsp;help&nbsp;students&nbsp;excel&nbsp;through&nbsp;\u003Cstrong\u003Eextensive&nbsp;MCQ&nbsp;practice&nbsp;with&nbsp;in-depth&nbsp;explanations\u003C/strong\u003E.&nbsp;Instead&nbsp;of&nbsp;traditional&nbsp;theory&nbsp;sessions,&nbsp;this&nbsp;course&nbsp;focuses&nbsp;entirely&nbsp;on&nbsp;\u003Cstrong\u003Equestion-solving\u003C/strong\u003E,&nbsp;enabling&nbsp;students&nbsp;to&nbsp;understand&nbsp;concepts&nbsp;through&nbsp;real&nbsp;exam-level&nbsp;problems.\u003C/p\u003E\u003Cp\u003EThe&nbsp;program&nbsp;covers&nbsp;all&nbsp;major&nbsp;sections&nbsp;of&nbsp;the&nbsp;C-DAC&nbsp;CAT&nbsp;syllabus,&nbsp;including&nbsp;\u003Cstrong\u003EQuantitative&nbsp;Aptitude,&nbsp;Logical&nbsp;Reasoning,&nbsp;English,&nbsp;Computer&nbsp;Fundamentals,&nbsp;C&nbsp;Programming,&nbsp;Data&nbsp;Structures,&nbsp;Operating&nbsp;Systems,&nbsp;Networking,&nbsp;OOP,&nbsp;Digital&nbsp;Electronics,&nbsp;and&nbsp;more\u003C/strong\u003E&nbsp;.\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003EEach&nbsp;session&nbsp;is&nbsp;structured&nbsp;to:\u003C/p\u003E\u003Cul\u003E\u003Cli\u003ESolve&nbsp;a&nbsp;variety&nbsp;of&nbsp;\u003Cstrong\u003EMCQs&nbsp;from&nbsp;basic&nbsp;to&nbsp;advanced&nbsp;level\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003EProvide&nbsp;\u003Cstrong\u003Estep-by-step&nbsp;explanations&nbsp;and&nbsp;shortcut&nbsp;techniques\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003EHighlight&nbsp;\u003Cstrong\u003Eimportant&nbsp;patterns&nbsp;and&nbsp;frequently&nbsp;asked&nbsp;questions\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003EImprove&nbsp;\u003Cstrong\u003Etime&nbsp;management&nbsp;and&nbsp;problem-solving&nbsp;speed\u003C/strong\u003E\u003C/li\u003E\u003C/ul\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003EThis&nbsp;practice-driven&nbsp;approach&nbsp;ensures&nbsp;students&nbsp;develop&nbsp;\u003Cstrong\u003Estrong&nbsp;exam&nbsp;temperament,&nbsp;accuracy,&nbsp;and&nbsp;confidence\u003C/strong\u003E,&nbsp;making&nbsp;them&nbsp;fully&nbsp;prepared&nbsp;to&nbsp;tackle&nbsp;the&nbsp;C-CAT&nbsp;effectively.\u003C/p\u003E",
+      "duration": {
+        "value": 30,
+        "unit": "hours"
+      },
+      "prerequisites": [
+        "Revision-Oriented Mindset: This program is ideal for students who want to revise concepts through intensive MCQ practice, not for beginners.",
+        "Basic Conceptual Clarity: Familiarity with subjects like Aptitude, Reasoning, Programming, and Core Computer Science topics is expected.",
+        "Willingness for Fast-Paced Practice: Since the course focuses only on MCQs with explanations, students should be comfortable with quick revision and problem-solving sessions."
+      ],
+      "learningOutcomes": [
+        "Improved Problem-Solving Speed Students will be able to solve MCQs faster using shortcut techniques and pattern recognition. ✅",
+        "Strong Concept Clarity through Practice Understanding of core concepts will be enhanced through detailed explanation of each question.",
+        "Higher Accuracy in Exams Regular MCQ practice reduces errors and improves answer precision",
+        "Familiarity with Exam Pattern Students will gain confidence by practicing C-CAT level questions across all sections.",
+        "Better Time Management Skills Ability to attempt more questions within limited time during the actual exam.",
+        "Identification of Weak Areas Continuous practice helps students recognize and improve their weak topics.",
+        "Enhanced Analytical Thinking Exposure to diverse problem types strengthens logical and analytical skills.",
+        "Exam Readiness & Confidence Boost Students will feel fully prepared and confident to attempt the C-DAC CAT exam effectively."
+      ],
+      "featured": false,
+      "isActive": true,
+      "viewCount": 961,
+      "visibleOn": ["sunbeaminfo.in"],
+      "createdAt": "2026-05-18T07:35:27.693Z",
+      "updatedAt": "2026-12-29T14:01:21.796Z",
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1781277548907-d1ffad8f.jpg",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Frme0mpj3SQ",
+      "order": 0
+    },
+    {
+      "_id": "6a155e5be7dc3fbf863541a9",
+      "name": "Agentic AI Engineering Bootcamp: Build Real-World Autonomous AI Systems - Part - III",
+      "slug": "agentic-ai-engineering-bootcamp-build-real-world-autonomous-ai-systems-part-iii",
+      "category": {
+        "_id": "69dd18cc1a61ea003c322d6d",
+        "name": "SunBeam Certified Courses",
+        "slug": "sunbeam-certified-courses",
+        "icon": "fa-certificate"
+      },
+      "shortDescription": "A hands-on, industry-focused bootcamp designed to help engineers build production-ready Agentic AI systems using modern frameworks, multi-agent architectures, and enterprise integration patterns.",
+      "description": "\u003Cp\u003E\u003Cstrong\u003EAgentic&nbsp;AI&nbsp;Engineering&nbsp;Bootcamp\u003C/strong\u003E&nbsp;is&nbsp;a&nbsp;&nbsp;intensive&nbsp;program&nbsp;designed&nbsp;to&nbsp;help&nbsp;developers&nbsp;build&nbsp;\u003Cstrong\u003Ereal-world&nbsp;autonomous&nbsp;AI&nbsp;systems\u003C/strong\u003E.&nbsp;The&nbsp;course&nbsp;focuses&nbsp;on&nbsp;\u003Cstrong\u003Eagentic&nbsp;architectures,&nbsp;multi-agent&nbsp;workflows,&nbsp;enterprise&nbsp;integrations,&nbsp;and&nbsp;production-ready&nbsp;AI&nbsp;applications\u003C/strong\u003E&nbsp;using&nbsp;modern&nbsp;frameworks&nbsp;like&nbsp;LangChain,&nbsp;LangGraph,&nbsp;and&nbsp;AutoGen.\u003C/p\u003E\u003Cp\u003EThrough&nbsp;hands-on&nbsp;labs&nbsp;and&nbsp;industry-driven&nbsp;projects,&nbsp;participants&nbsp;will&nbsp;learn&nbsp;to&nbsp;design&nbsp;\u003Cstrong\u003Eintelligent&nbsp;AI&nbsp;agents,&nbsp;automate&nbsp;workflows,&nbsp;and&nbsp;develop&nbsp;scalable&nbsp;AI&nbsp;copilots\u003C/strong\u003E,&nbsp;making&nbsp;them&nbsp;ready&nbsp;for&nbsp;high-demand&nbsp;roles&nbsp;in&nbsp;the&nbsp;evolving&nbsp;AI&nbsp;industry.\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch3\u003E\u003Cstrong\u003ECourse&nbsp;Description\u003C/strong\u003E\u003C/h3\u003E\u003Cul\u003E\u003Cli\u003E\u003Cstrong\u003ETrainer:&nbsp;Amit&nbsp;Kulkarni.\u003C/strong\u003E\u003C/li\u003E\u003C/ul\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch3\u003E\u003Cstrong\u003ESchedule\u003C/strong\u003E\u003C/h3\u003E\u003Cul\u003E\u003Cli\u003E\u003Cstrong\u003ECourse&nbsp;Duration:&nbsp;50+&nbsp;Hours&nbsp;-&nbsp;5&nbsp;Weeks&nbsp;(Mon-Fri)&nbsp;\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003E\u003Cstrong\u003ETime:&nbsp;9:00&nbsp;PM&nbsp;to&nbsp;11:00&nbsp;PM\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003E\u003Cstrong\u003EDate:&nbsp;Mon,&nbsp;31-Aug-2026&nbsp;To&nbsp;Wen,&nbsp;07-Oct-2026\u003C/strong\u003E\u003C/li\u003E\u003C/ul\u003E\u003Ch3\u003E\u003C/h3\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch2\u003E\u003Cstrong\u003ETarget&nbsp;Audience\u003C/strong\u003E\u003C/h2\u003E\u003Cp\u003E\u003Cstrong\u003EAI&nbsp;Engineers&nbsp;and&nbsp;ML&nbsp;Engineers&nbsp;transitioning&nbsp;to&nbsp;agentic&nbsp;systems\u003C/strong\u003E\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003EGenerative&nbsp;AI&nbsp;Developers&nbsp;with&nbsp;RAG/LLM&nbsp;experience\u003C/strong\u003E\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003ESoftware&nbsp;Developers&nbsp;building&nbsp;AI-powered&nbsp;products\u003C/strong\u003E\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003EAI&nbsp;Product&nbsp;Engineers&nbsp;moving&nbsp;into&nbsp;autonomous&nbsp;workflow&nbsp;design\u003C/strong\u003E\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch3\u003E\u003C/h3\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch2\u003ETechnologies&nbsp;Covered\u003C/h2\u003E\u003Cp\u003E\u003Cstrong\u003EOrchestration&nbsp;Frameworks\u003C/strong\u003E\u003C/p\u003E\u003Cul\u003E\u003Cli\u003E\u003Cstrong\u003ELangChain,&nbsp;LangGraph\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003E\u003Cstrong\u003ECrewAI,&nbsp;AutoGen&nbsp;(v0.4)\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003E\u003Cstrong\u003EOpenAI&nbsp;SDK,&nbsp;Anthropic&nbsp;SDK\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003E\u003Cstrong\u003ELlamaIndex&nbsp;(for&nbsp;knowledge&nbsp;systems)\u003C/strong\u003E\u003C/li\u003E\u003C/ul\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003EEvaluation&nbsp;and&nbsp;Observability\u003C/strong\u003E\u003C/p\u003E\u003Cul\u003E\u003Cli\u003E\u003Cstrong\u003ELangSmith\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003E\u003Cstrong\u003ERAGAS\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003E\u003Cstrong\u003EArize&nbsp;/&nbsp;Helicone&nbsp;(overview)\u003C/strong\u003E\u003C/li\u003E\u003C/ul\u003E\u003Cp\u003E\u003Cstrong\u003EBackend\u003C/strong\u003E\u003C/p\u003E\u003Cul\u003E\u003Cli\u003E\u003Cstrong\u003EFastAPI,&nbsp;Python&nbsp;asyncio\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003E\u003Cstrong\u003EREST&nbsp;APIs,&nbsp;WebSockets,&nbsp;SSE\u003C/strong\u003E\u003C/li\u003E\u003C/ul\u003E\u003Cp\u003E\u003Cstrong\u003EFrontend\u003C/strong\u003E\u003C/p\u003E\u003Cul\u003E\u003Cli\u003E\u003Cstrong\u003EStreamlit&nbsp;(rapid&nbsp;prototyping)\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003E\u003Cstrong\u003EReact&nbsp;(chat&nbsp;UI&nbsp;component)\u003C/strong\u003E\u003C/li\u003E\u003C/ul\u003E\u003Cp\u003E\u003Cstrong\u003EInfrastructure\u003C/strong\u003E\u003C/p\u003E\u003Cul\u003E\u003Cli\u003E\u003Cstrong\u003EDocker&nbsp;basics\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003E\u003Cstrong\u003EEnvironment&nbsp;and&nbsp;secret&nbsp;management\u003C/strong\u003E\u003C/li\u003E\u003C/ul\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch3\u003E\u003Cstrong\u003ECourse&nbsp;Outcomes\u003C/strong\u003E\u003C/h3\u003E\u003Cp\u003E\u003Cstrong\u003EStudents&nbsp;will&nbsp;be&nbsp;able&nbsp;to:\u003C/strong\u003E\u003C/p\u003E\u003Cul\u003E\u003Cli\u003E\u003Cstrong\u003EDesign&nbsp;and&nbsp;build&nbsp;autonomous&nbsp;AI&nbsp;agents&nbsp;from&nbsp;scratch\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003E\u003Cstrong\u003EArchitect&nbsp;stateful&nbsp;multi-agent&nbsp;workflows&nbsp;using&nbsp;LangGraph,&nbsp;CrewAI,&nbsp;and&nbsp;AutoGen\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003E\u003Cstrong\u003EImplement&nbsp;agentic&nbsp;RAG&nbsp;systems&nbsp;with&nbsp;dynamic&nbsp;retrieval&nbsp;and&nbsp;self-correction\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003E\u003Cstrong\u003EIntegrate&nbsp;agents&nbsp;with&nbsp;enterprise&nbsp;tools&nbsp;(Slack,&nbsp;Gmail,&nbsp;CRM,&nbsp;internal&nbsp;APIs)\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003E\u003Cstrong\u003EEvaluate&nbsp;agents&nbsp;using&nbsp;trajectory&nbsp;evals,&nbsp;LLM-as-judge,&nbsp;and&nbsp;task&nbsp;success&nbsp;metrics\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003E\u003Cstrong\u003EMonitor&nbsp;and&nbsp;trace&nbsp;production&nbsp;agent&nbsp;runs&nbsp;with&nbsp;observability&nbsp;tooling\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003E\u003Cstrong\u003EManage&nbsp;token&nbsp;costs&nbsp;and&nbsp;optimize&nbsp;agentic&nbsp;loops&nbsp;for&nbsp;production&nbsp;scale\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003E\u003Cstrong\u003ESecure&nbsp;AI&nbsp;systems&nbsp;against&nbsp;prompt&nbsp;injection&nbsp;and&nbsp;data&nbsp;leakage\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003E\u003Cstrong\u003EBuild&nbsp;full-stack&nbsp;AI&nbsp;applications&nbsp;with&nbsp;streaming&nbsp;UIs&nbsp;and&nbsp;human-in-the-loop&nbsp;workflows\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003E\u003Cstrong\u003EShip&nbsp;production-ready&nbsp;AI&nbsp;products&nbsp;with&nbsp;feedback&nbsp;loops&nbsp;and&nbsp;iterative&nbsp;improvement\u003C/strong\u003E\u003C/li\u003E\u003C/ul\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch3\u003E\u003Cstrong\u003ECareer&nbsp;Opportunities\u003C/strong\u003E\u003C/h3\u003E\u003Cul\u003E\u003Cli\u003E\u003Cstrong\u003EAgentic&nbsp;AI&nbsp;Engineer\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003E\u003Cstrong\u003ELLM&nbsp;/&nbsp;AI&nbsp;Systems&nbsp;Engineer\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003E\u003Cstrong\u003EAI&nbsp;Solutions&nbsp;Architect\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003E\u003Cstrong\u003EGenerative&nbsp;AI&nbsp;Developer\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003E\u003Cstrong\u003EAI&nbsp;Automation&nbsp;Engineer\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003E\u003Cstrong\u003EEnterprise&nbsp;AI&nbsp;Developer\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003E\u003Cstrong\u003EAI&nbsp;Product&nbsp;Engineer\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003E\u003Cstrong\u003EAI&nbsp;Reliability&nbsp;Engineer\u003C/strong\u003E\u003C/li\u003E\u003C/ul\u003E",
+      "duration": {
+        "value": 5,
+        "unit": "weeks"
+      },
+      "prerequisites": [
+        "Strong Python (async/await, decorators, OOP)",
+        "REST APIs and FastAPI or Flask basics",
+        "Git, GitHub, JSON",
+        "Machine Learning and Deep Learning fundamentals",
+        "Transformers and LLMs",
+        "Prompt Engineering",
+        "Embeddings and Vector Databases",
+        "MCP (Model Context Protocol) basics"
+      ],
+      "learningOutcomes": [],
+      "featured": true,
+      "isActive": true,
+      "order": 0,
+      "viewCount": 2484,
+      "visibleOn": ["sunbeaminfo.in"],
+      "createdAt": "2026-05-26T08:48:27.454Z",
+      "updatedAt": "2026-12-29T14:00:57.399Z",
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1787036068592-c4a0cf5b.jpg"
+    },
+    {
+      "_id": "6a38d07ee7dc3fbf863cd6a2",
+      "name": "PreCAT-Section-B",
+      "slug": "precat-section-b",
+      "category": {
+        "_id": "69dd18cc1a61ea003c322d68",
+        "name": "Entrance Preparatory Courses",
+        "slug": "entrance-preparatory-courses",
+        "icon": "fa-graduation-cap"
+      },
+      "shortDescription": "Section B Preparation Course is a comprehensive program designed to build strong fundamentals in C Programming, Data Structures,Object-Oriented Concepts, Operating Systems,Networking,Big Data and Artificial Intelligence.\nThe course focuses on concept clarity,problem-solving skills,and exam-oriented preparation, helping students confidently tackle technical questions in competitive exams like C-CAT",
+      "description": "\u003Cp\u003EThe&nbsp;\u003Cstrong\u003ESection&nbsp;B&nbsp;Preparation&nbsp;Course\u003C/strong\u003E&nbsp;is&nbsp;a&nbsp;structured&nbsp;and&nbsp;intensive&nbsp;program&nbsp;aimed&nbsp;at&nbsp;equipping&nbsp;students&nbsp;with&nbsp;strong&nbsp;foundations&nbsp;in&nbsp;core&nbsp;computer&nbsp;science&nbsp;subjects&nbsp;required&nbsp;for&nbsp;competitive&nbsp;exams&nbsp;and&nbsp;technical&nbsp;careers.\u003C/p\u003E\u003Cp\u003EThe&nbsp;course&nbsp;begins&nbsp;with&nbsp;\u003Cstrong\u003EC&nbsp;Programming\u003C/strong\u003E,&nbsp;covering&nbsp;fundamentals&nbsp;such&nbsp;as&nbsp;data&nbsp;types,&nbsp;control&nbsp;structures,&nbsp;functions,&nbsp;pointers,&nbsp;arrays,&nbsp;strings,&nbsp;memory&nbsp;management,&nbsp;structures,&nbsp;unions,&nbsp;and&nbsp;file&nbsp;handling.&nbsp;Emphasis&nbsp;is&nbsp;placed&nbsp;on&nbsp;developing&nbsp;strong&nbsp;programming&nbsp;logic&nbsp;and&nbsp;problem-solving&nbsp;ability.\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003EIt&nbsp;then&nbsp;progresses&nbsp;to&nbsp;\u003Cstrong\u003EData&nbsp;Structures&nbsp;and&nbsp;Algorithms\u003C/strong\u003E,&nbsp;where&nbsp;students&nbsp;learn&nbsp;essential&nbsp;concepts&nbsp;like&nbsp;time&nbsp;complexity,&nbsp;sorting&nbsp;and&nbsp;searching&nbsp;techniques,&nbsp;and&nbsp;important&nbsp;data&nbsp;structures&nbsp;including&nbsp;stacks,&nbsp;queues,&nbsp;linked&nbsp;lists,&nbsp;trees,&nbsp;and&nbsp;graphs.&nbsp;This&nbsp;section&nbsp;strengthens&nbsp;analytical&nbsp;thinking&nbsp;and&nbsp;coding&nbsp;efficiency.\u003C/p\u003E\u003Cp\u003EThe&nbsp;program&nbsp;also&nbsp;includes&nbsp;\u003Cstrong\u003EObject-Oriented&nbsp;Programming&nbsp;concepts\u003C/strong\u003E,&nbsp;focusing&nbsp;on&nbsp;principles&nbsp;such&nbsp;as&nbsp;classes,&nbsp;objects,&nbsp;inheritance,&nbsp;polymorphism,&nbsp;abstraction,&nbsp;and&nbsp;templates,&nbsp;enabling&nbsp;students&nbsp;to&nbsp;understand&nbsp;modern&nbsp;programming&nbsp;paradigms.\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003EIn&nbsp;addition,&nbsp;students&nbsp;gain&nbsp;knowledge&nbsp;of&nbsp;\u003Cstrong\u003EOperating&nbsp;Systems\u003C/strong\u003E,&nbsp;including&nbsp;process&nbsp;management,&nbsp;memory&nbsp;management,&nbsp;scheduling&nbsp;algorithms,&nbsp;and&nbsp;file&nbsp;systems,&nbsp;which&nbsp;are&nbsp;crucial&nbsp;for&nbsp;understanding&nbsp;how&nbsp;software&nbsp;interacts&nbsp;with&nbsp;hardware.\u003C/p\u003E\u003Cp\u003EThe&nbsp;course&nbsp;further&nbsp;covers&nbsp;\u003Cstrong\u003EData&nbsp;Communication&nbsp;and&nbsp;Networking\u003C/strong\u003E,&nbsp;introducing&nbsp;networking&nbsp;fundamentals,&nbsp;OSI&nbsp;model,&nbsp;TCP/IP&nbsp;protocols,&nbsp;IP&nbsp;addressing,&nbsp;and&nbsp;network&nbsp;devices.\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003ETo&nbsp;align&nbsp;with&nbsp;current&nbsp;industry&nbsp;trends,&nbsp;the&nbsp;syllabus&nbsp;includes&nbsp;\u003Cstrong\u003EBasics&nbsp;of&nbsp;Big&nbsp;Data\u003C/strong\u003E,&nbsp;covering&nbsp;concepts&nbsp;like&nbsp;data&nbsp;processing,&nbsp;RDBMS&nbsp;vs&nbsp;NoSQL,&nbsp;ETL&nbsp;processes,&nbsp;and&nbsp;frameworks&nbsp;such&nbsp;as&nbsp;Hadoop&nbsp;and&nbsp;Spark.\u003C/p\u003E\u003Cp\u003EFinally,&nbsp;an&nbsp;introduction&nbsp;to&nbsp;\u003Cstrong\u003EArtificial&nbsp;Intelligence\u003C/strong\u003E&nbsp;provides&nbsp;insights&nbsp;into&nbsp;AI&nbsp;concepts,&nbsp;machine&nbsp;learning&nbsp;basics,&nbsp;neural&nbsp;networks,&nbsp;and&nbsp;real-world&nbsp;applications.\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003EOverall,&nbsp;this&nbsp;course&nbsp;is&nbsp;designed&nbsp;to&nbsp;provide:\u003C/p\u003E\u003Cul\u003E\u003Cli\u003EStrong&nbsp;conceptual&nbsp;understanding\u003C/li\u003E\u003Cli\u003EPractical&nbsp;problem-solving&nbsp;skills\u003C/li\u003E\u003Cli\u003EExam-focused&nbsp;preparation&nbsp;strategy\u003C/li\u003E\u003C/ul\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003Emaking&nbsp;it&nbsp;ideal&nbsp;for&nbsp;students&nbsp;aiming&nbsp;to&nbsp;excel&nbsp;in&nbsp;\u003Cstrong\u003EC-CAT&nbsp;and&nbsp;other&nbsp;technical&nbsp;entrance&nbsp;exams\u003C/strong\u003E.\u003C/p\u003E",
+      "duration": {
+        "value": 100,
+        "unit": "hours"
+      },
+      "prerequisites": [
+        "Computer Fundamentals ... Students who are eligible for Full-time PGCP Courses offered by CDAC(e.g., B.E., B.Tech, MCA, M.Sc. Computer Science graduates)"
+      ],
+      "learningOutcomes": [
+        "All C-CAT entrance exam topics of Section B",
+        "frequently asked topics",
+        "Learn shortcut",
+        "tricks to improve speed + accuracy to solve more questions in less time",
+        "a structured approach to crack complex problems easily",
+        "C-CAT level questions & mock tests",
+        "actual exam pattern and difficulty level",
+        "fundamentals in C Programming & Data Structures",
+        "Understand Operating Systems, Networking & OOP concepts",
+        "being an fresher how to prepare for both exam + industry technical interviews",
+        "latest technology trends"
+      ],
+      "featured": true,
+      "isActive": true,
+      "order": 0,
+      "viewCount": 339,
+      "visibleOn": ["sunbeaminfo.in"],
+      "createdAt": "2026-06-22T06:04:46.834Z",
+      "updatedAt": "2026-12-28T21:32:25.889Z",
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1782205139297-4b07a8d9.jpg"
+    },
+    {
+      "_id": "6a42713de7dc3fbf863f104b",
+      "name": "Spring Boot (Advanced Java)",
+      "slug": "spring-boot-advanced-java",
+      "category": {
+        "_id": "69dd18cc1a61ea003c322d6d",
+        "name": "SunBeam Certified Courses",
+        "slug": "sunbeam-certified-courses",
+        "icon": "fa-certificate"
+      },
+      "shortDescription": "Master Spring Boot by building modern, enterprise-grade Java applications from the ground up. Learn Spring Core, REST APIs, JPA, Security, Testing, Docker, AWS deployment, GraphQL Essentials, and the latest Spring AI capabilities through hands-on coding sessions and a real-world capstone project. Designed to help developers build strong fundamentals and become industry-ready.",
+      "description": "\u003Ch3\u003E\u003Cstrong\u003ETrainer:&nbsp;\u003C/strong\u003ENilesh&nbsp;Ghule\u003Cem\u003E.\u003C/em\u003E\u003C/h3\u003E\u003Ch3\u003E\u003C/h3\u003E\u003Ch3\u003E\u003C/h3\u003E\u003Ch3\u003E\u003Cstrong\u003ESchedule\u003C/strong\u003E\u003C/h3\u003E\u003Cul\u003E\u003Cli\u003ECourse&nbsp;Duration:&nbsp;100+&nbsp;Hours&nbsp;-&nbsp;12&nbsp;Weeks&nbsp;(Sat-Sun)&nbsp;\u003C/li\u003E\u003Cli\u003ETime:&nbsp;8:00&nbsp;AM&nbsp;to&nbsp;12:00&nbsp;PM\u003C/li\u003E\u003Cli\u003EDate:&nbsp;Sat,&nbsp;25-July-2026&nbsp;To&nbsp;17&nbsp;-Oct-2026\u003C/li\u003E\u003C/ul\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch3\u003E\u003C/h3\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch3\u003E\u003Cstrong\u003ECourse&nbsp;Highlights\u003C/strong\u003E\u003C/h3\u003E\u003Cul\u003E\u003Cli\u003EInstructor-led&nbsp;Online&nbsp;course\u003C/li\u003E\u003Cli\u003ELive&nbsp;coding&nbsp;demos\u003C/li\u003E\u003Cli\u003ECapstone&nbsp;project\u003C/li\u003E\u003Cli\u003ERecordings&nbsp;available&nbsp;till&nbsp;31-Dec-2026\u003C/li\u003E\u003Cli\u003EIntroduce&nbsp;Spring&nbsp;AI\u003C/li\u003E\u003Cli\u003EDeploy&nbsp;with&nbsp;Docker&nbsp;&amp;&nbsp;AWS\u003C/li\u003E\u003Cli\u003EBuild&nbsp;Solid&nbsp;Foundations\u003C/li\u003E\u003Cli\u003EInterview&nbsp;Questions&nbsp;Preparations\u003C/li\u003E\u003C/ul\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch3\u003E\u003Cstrong\u003ETools\u003C/strong\u003E\u003C/h3\u003E\u003Cul\u003E\u003Cli\u003EJava&nbsp;21\u003C/li\u003E\u003Cli\u003ESTS&nbsp;4.x\u003C/li\u003E\u003Cli\u003EMaven\u003C/li\u003E\u003Cli\u003EMySQL\u003C/li\u003E\u003Cli\u003EPostman\u003C/li\u003E\u003Cli\u003EDocker&nbsp;(on&nbsp;WSL/VM/Linux)\u003C/li\u003E\u003C/ul\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch3\u003E\u003Cstrong\u003EWhat&nbsp;You&nbsp;Will&nbsp;Learn?\u003C/strong\u003E\u003C/h3\u003E\u003Cul\u003E\u003Cli\u003ESpring&nbsp;Framework&nbsp;Fundamentals\u003C/li\u003E\u003Cli\u003EDependency&nbsp;Injection&nbsp;&amp;&nbsp;IoC\u003C/li\u003E\u003Cli\u003ESpring&nbsp;Boot&nbsp;Development\u003C/li\u003E\u003Cli\u003EREST&nbsp;API&nbsp;Development\u003C/li\u003E\u003Cli\u003EValidation&nbsp;&amp;&nbsp;Exception&nbsp;Handling\u003C/li\u003E\u003Cli\u003ESpring&nbsp;Data&nbsp;JPA\u003C/li\u003E\u003Cli\u003ESpring&nbsp;Security&nbsp;&amp;&nbsp;JWT\u003C/li\u003E\u003Cli\u003EAPI&nbsp;Testing&nbsp;with&nbsp;MockMvc\u003C/li\u003E\u003Cli\u003EGenerative&nbsp;AI&nbsp;with&nbsp;Spring&nbsp;AI\u003C/li\u003E\u003Cli\u003ERAG&nbsp;&amp;&nbsp;Tool&nbsp;Calling&nbsp;Concepts\u003C/li\u003E\u003Cli\u003EDocker&nbsp;Containerization\u003C/li\u003E\u003Cli\u003EAWS&nbsp;EC2&nbsp;Deployment\u003C/li\u003E\u003Cli\u003EGraphQL&nbsp;Essentials\u003C/li\u003E\u003C/ul\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch3\u003E\u003Cstrong\u003EWho&nbsp;Should&nbsp;Join&nbsp;This&nbsp;Course?\u003C/strong\u003E\u003C/h3\u003E\u003Cul\u003E\u003Cli\u003EJava&nbsp;Developers\u003C/li\u003E\u003Cli\u003ESoftware&nbsp;Engineers\u003C/li\u003E\u003Cli\u003EFull-Stack&nbsp;Developers\u003C/li\u003E\u003Cli\u003EBackend&nbsp;Developers\u003C/li\u003E\u003Cli\u003EWorking&nbsp;Professionals\u003C/li\u003E\u003Cli\u003EEngineering&nbsp;Students\u003C/li\u003E\u003Cli\u003EFresh&nbsp;Graduates\u003C/li\u003E\u003Cli\u003ECareer&nbsp;Transitioners\u003C/li\u003E\u003Cli\u003EDevelopers&nbsp;Preparing&nbsp;for&nbsp;Interviews\u003C/li\u003E\u003Cli\u003EAnyone&nbsp;Looking&nbsp;to&nbsp;Learn&nbsp;Spring&nbsp;Boot&nbsp;from&nbsp;Scratch\u003C/li\u003E\u003C/ul\u003E",
+      "duration": {
+        "value": 12,
+        "unit": "weeks"
+      },
+      "prerequisites": [
+        "Java OOP",
+        "Collections Framework",
+        "Exception Handling",
+        "JDBC",
+        "RDBMS",
+        "Maven Basics"
+      ],
+      "learningOutcomes": [],
+      "featured": true,
+      "isActive": true,
+      "order": 0,
+      "viewCount": 2719,
+      "visibleOn": ["sunbeaminfo.in"],
+      "createdAt": "2026-06-29T13:21:01.325Z",
+      "updatedAt": "2026-12-29T14:11:17.810Z",
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1783506836456-6a2e053b.jpg"
+    },
+    {
+      "_id": "6a5f32e8051f7b0302d08dd7",
+      "name": "Modern C++",
+      "slug": "modern-c",
+      "category": {
+        "_id": "69dd18cc1a61ea003c322d6d",
+        "name": "SunBeam Certified Courses",
+        "slug": "sunbeam-certified-courses",
+        "icon": "fa-certificate"
+      },
+      "shortDescription": "Learn Modern C++ from C++11 to C++23 with hands-on examples. This course covers modern language features, OOP, move semantics, templates, lambdas, smart pointers, STL, concurrency, filesystem, coroutines, and modules to help you write efficient, clean, and industry-standard C++ code.\n",
+      "description": "\u003Ch3\u003E\u003Cstrong\u003ETrainer:&nbsp;\u003C/strong\u003ENilesh&nbsp;Ghule\u003Cem\u003E.\u003C/em\u003E\u003C/h3\u003E\u003Ch3\u003E\u003C/h3\u003E\u003Ch3\u003E\u003Cstrong\u003EStart&nbsp;Date&nbsp;:\u003C/strong\u003E\u003C/h3\u003E\u003Cul\u003E\u003Cli\u003E\u003Cstrong\u003E21&nbsp;October&nbsp;2026&nbsp;to&nbsp;10&nbsp;December&nbsp;2026\u003Cu\u003E&nbsp;\u003C/u\u003E\u003C/strong\u003E\u003Cstrong style=\"color: rgb(0, 102, 204);\"\u003E\u003Cu\u003E(Diwali&nbsp;break&nbsp;&nbsp;05&nbsp;Nov&nbsp;to&nbsp;15&nbsp;Nov)\u003C/u\u003E\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003E\u003Cstrong style=\"background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);\"\u003ECourse&nbsp;Duration:&nbsp;\u003C/strong\u003E\u003Cstrong style=\"background-color: rgb(255, 255, 255); color: rgb(9, 134, 88);\"\u003E60\u003C/strong\u003E\u003Cstrong style=\"background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);\"\u003E+&nbsp;Hours&nbsp;-&nbsp;\u003C/strong\u003E\u003Cstrong style=\"background-color: rgb(255, 255, 255); color: rgb(9, 134, 88);\"\u003E6\u003C/strong\u003E\u003Cstrong style=\"background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);\"\u003E&nbsp;Weeks&nbsp;(Mon-Fri)&nbsp;\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003E\u003Cstrong style=\"background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);\"\u003ETime:&nbsp;\u003C/strong\u003E\u003Cstrong style=\"background-color: rgb(255, 255, 255); color: rgb(9, 134, 88);\"\u003E8\u003C/strong\u003E\u003Cstrong style=\"background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);\"\u003E:\u003C/strong\u003E\u003Cstrong style=\"background-color: rgb(255, 255, 255); color: rgb(9, 134, 88);\"\u003E00\u003C/strong\u003E\u003Cstrong style=\"background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);\"\u003E&nbsp;PM&nbsp;to&nbsp;\u003C/strong\u003E\u003Cstrong style=\"background-color: rgb(255, 255, 255); color: rgb(9, 134, 88);\"\u003E10\u003C/strong\u003E\u003Cstrong style=\"background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);\"\u003E:\u003C/strong\u003E\u003Cstrong style=\"background-color: rgb(255, 255, 255); color: rgb(9, 134, 88);\"\u003E00\u003C/strong\u003E\u003Cstrong style=\"background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);\"\u003E&nbsp;PM\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003E\u003Cstrong style=\"background-color: rgb(255, 255, 255);\"\u003ERecordings&nbsp;available&nbsp;till&nbsp;10-Feb-2027\u003C/strong\u003E\u003C/li\u003E\u003C/ul\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch3\u003E\u003Cstrong\u003EFees&nbsp;&amp;&nbsp;Offers\u003C/strong\u003E\u003C/h3\u003E\u003Cul\u003E\u003Cli\u003E\u003Cstrong\u003E&nbsp;Fees:&nbsp;Rs.&nbsp;12,900/-\u003C/strong\u003E\u003C/li\u003E\u003C/ul\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch1\u003E\u003C/h1\u003E\u003Ch1\u003EModern&nbsp;C++&nbsp;(C++11–&nbsp;C++23)&nbsp;\u003C/h1\u003E\u003Cp\u003EMaster&nbsp;modern&nbsp;C++&nbsp;from&nbsp;C++11&nbsp;to&nbsp;C++23&nbsp;through&nbsp;a&nbsp;practical,&nbsp;industry-focused&nbsp;curriculum.&nbsp;This&nbsp;course&nbsp;covers&nbsp;the&nbsp;latest&nbsp;language&nbsp;features,&nbsp;object-oriented&nbsp;programming&nbsp;enhancements,&nbsp;move&nbsp;semantics,&nbsp;templates,&nbsp;lambda&nbsp;expressions,&nbsp;smart&nbsp;pointers,&nbsp;the&nbsp;Standard&nbsp;Template&nbsp;Library&nbsp;(STL),&nbsp;concurrency,&nbsp;filesystem&nbsp;programming,&nbsp;coroutines,&nbsp;and&nbsp;modules.&nbsp;Learn&nbsp;how&nbsp;to&nbsp;write&nbsp;clean,&nbsp;efficient,&nbsp;and&nbsp;high-performance&nbsp;C++&nbsp;code&nbsp;using&nbsp;modern&nbsp;best&nbsp;practices&nbsp;and&nbsp;real-world&nbsp;examples.\u003C/p\u003E\u003Cp\u003EWhether&nbsp;you&#39;re&nbsp;an&nbsp;experienced&nbsp;C++&nbsp;developer&nbsp;looking&nbsp;to&nbsp;upgrade&nbsp;your&nbsp;skills&nbsp;or&nbsp;a&nbsp;programmer&nbsp;preparing&nbsp;for&nbsp;technical&nbsp;interviews&nbsp;and&nbsp;modern&nbsp;software&nbsp;development,&nbsp;this&nbsp;course&nbsp;will&nbsp;help&nbsp;you&nbsp;build&nbsp;a&nbsp;strong&nbsp;foundation&nbsp;in&nbsp;contemporary&nbsp;C++&nbsp;programming&nbsp;and&nbsp;industry-standard&nbsp;coding&nbsp;techniques.\u003C/p\u003E",
+      "prerequisites": ["Traditional C++ (C++98)", "https://sunbeaminfo.in/courses/c"],
+      "learningOutcomes": [
+        "Master Modern C++ development practices.",
+        "Learn industry-relevant C++11/14/17/20/23 features.",
+        "Write safer, cleaner and more efficient C++ code.",
+        "Improve STL, template and concurrency skills.",
+        "Prepare for modern C++ interviews."
+      ],
+      "featured": true,
+      "isActive": true,
+      "order": 0,
+      "viewCount": 1365,
+      "visibleOn": ["sunbeaminfo.in"],
+      "createdAt": "2026-07-21T08:50:48.035Z",
+      "updatedAt": "2026-12-29T02:28:28.139Z",
+      "duration": {
+        "value": 60,
+        "unit": "hours"
+      },
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1784627730945-f8fadce8.jpg"
+    },
+    {
+      "_id": "6a97e28d1f9307d9ef6d6246",
+      "name": "Enterprise System Design: From Foundation to Cracking Interviews",
+      "slug": "enterprise-system-design-from-foundation-to-cracking-interviews",
+      "category": {
+        "_id": "69dd18cc1a61ea003c322d6d",
+        "name": "SunBeam Certified Courses",
+        "slug": "sunbeam-certified-courses",
+        "icon": "fa-certificate"
+      },
+      "shortDescription": "",
+      "description": "\u003Ch3\u003E\u003Cstrong\u003ETrainer:&nbsp;\u003C/strong\u003EAmit&nbsp;Kulkarni\u003Cem\u003E.\u003C/em\u003E\u003C/h3\u003E\u003Ch3\u003E\u003C/h3\u003E\u003Ch3\u003E\u003Cstrong\u003EStart&nbsp;Date&nbsp;:\u003C/strong\u003E\u003C/h3\u003E\u003Ch2\u003E\u003Cstrong\u003E27&nbsp;Jan&nbsp;2027&nbsp;To&nbsp;23&nbsp;March&nbsp;2027\u003C/strong\u003E\u003C/h2\u003E\u003Ch2\u003E\u003Cstrong style=\"color: rgb(153, 51, 255);\"\u003EFees:&nbsp;₹21,999&nbsp;including&nbsp;GST\u003C/strong\u003E\u003C/h2\u003E\u003Ch2\u003E\u003Cstrong style=\"color: rgb(153, 51, 255);\"\u003EEarly&nbsp;Bird&nbsp;offer&nbsp;&nbsp;₹19,999/-&nbsp;&nbsp;till&nbsp;25&nbsp;January&nbsp;2027&nbsp;including&nbsp;GST&nbsp;\u003C/strong\u003E\u003Cstrong style=\"color: rgb(107, 36, 178);\"\u003EOr&nbsp;\u003C/strong\u003E\u003C/h2\u003E\u003Ch2\u003E\u003Cstrong style=\"color: rgb(153, 51, 255);\"\u003ERs.&nbsp;18,000/-&nbsp;each&nbsp;for&nbsp;Group&nbsp;of&nbsp;5&nbsp;till&nbsp;25&nbsp;January&nbsp;2027&nbsp;including&nbsp;GST\u003C/strong\u003E\u003C/h2\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch2\u003E\u003Cstrong\u003ERecordings&nbsp;available&nbsp;till&nbsp;27-June-2027\u003C/strong\u003E\u003C/h2\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003EThis&nbsp;80-Hour&nbsp;Live&nbsp;Interactive&nbsp;Masterclass&nbsp;bridges&nbsp;the&nbsp;gap&nbsp;between&nbsp;theoretical&nbsp;knowledge&nbsp;and&nbsp;real&nbsp;world&nbsp;large-scale&nbsp;system&nbsp;engineering.&nbsp;Designed&nbsp;for&nbsp;both&nbsp;high-potential&nbsp;beginners&nbsp;and&nbsp;senior&nbsp;software&nbsp;engineers,&nbsp;the&nbsp;course&nbsp;transforms&nbsp;developers&nbsp;into&nbsp;system&nbsp;architects&nbsp;who&nbsp;can&nbsp;design,&nbsp;scale,&nbsp;operate,&nbsp;and&nbsp;defend&nbsp;enterprise-grade&nbsp;architectures&nbsp;serving&nbsp;millions&nbsp;of&nbsp;concurrent&nbsp;users&nbsp;—&nbsp;including&nbsp;the&nbsp;new&nbsp;generation&nbsp;of&nbsp;AI/LLM-powered&nbsp;systems&nbsp;that&nbsp;modern&nbsp;interviews&nbsp;increasingly&nbsp;demand.The&nbsp;curriculum&nbsp;is&nbsp;aligned&nbsp;with&nbsp;expectations&nbsp;at&nbsp;FAANG&nbsp;(Meta,&nbsp;Apple,&nbsp;Amazon,&nbsp;Netflix,&nbsp;Google),&nbsp;Tier-1&nbsp;Product&nbsp;Companies&nbsp;(Uber,&nbsp;Stripe,&nbsp;Airbnb,&nbsp;Snowflake,&nbsp;OpenAI,&nbsp;Anthropic)&nbsp;,&nbsp;and&nbsp;Global&nbsp;Unicorns.\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003ETarget&nbsp;Audience\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003EPersona&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Current&nbsp;Experience&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Early-Career\u003C/strong\u003E\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003EEarly-Career&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0&nbsp;–&nbsp;2&nbsp;Years&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fast-track&nbsp;transition&nbsp;to&nbsp;SDE-2.&nbsp;Master&nbsp;core&nbsp;distributed&nbsp;system\u003C/p\u003E\u003Cp\u003EEngineers&nbsp;/&nbsp;SDE-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;fundamentals,&nbsp;Low-Level&nbsp;Design&nbsp;(LLD),&nbsp;object-oriented&nbsp;modeling&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\u003C/p\u003E\u003Cp\u003E&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;and&nbsp;clear&nbsp;technical&nbsp;communication&nbsp;in&nbsp;system&nbsp;design&nbsp;rounds.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003EMid&nbsp;to&nbsp;Senior&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Crack&nbsp;Senior/Staff&nbsp;SDE&nbsp;interviews.Master&nbsp;High-Level&nbsp;Design&nbsp;Engineers&nbsp;/&nbsp;SDE-2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3&nbsp;–&nbsp;7&nbsp;Years&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(HLD)&nbsp;trade-off&nbsp;analysis,&nbsp;multi-region&nbsp;architectures,concurrency,\u003C/p\u003E\u003Cp\u003E&amp;&nbsp;SDE-3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;scalability,&nbsp;fault&nbsp;tolerance,&nbsp;and&nbsp;data&nbsp;consistency.\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003ETech&nbsp;Leads&nbsp;&amp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Lead&nbsp;architectural&nbsp;decision-making,&nbsp;modernize&nbsp;legacy&nbsp;monoliths\u003C/p\u003E\u003Cp\u003EEngineering&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7+&nbsp;Years&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;to&nbsp;resilient&nbsp;microservices,&nbsp;evaluate&nbsp;cost-latency\u003C/p\u003E\u003Cp\u003EManagers&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;trade-offs,&nbsp;and&nbsp;conduct&nbsp;architectural&nbsp;design&nbsp;reviews.\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003EBackend&nbsp;&amp;&nbsp;Full-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Any&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Level&nbsp;up&nbsp;from&nbsp;writing&nbsp;business&nbsp;logic&nbsp;to&nbsp;designing&nbsp;reliable,\u003C/p\u003E\u003Cp\u003EStack&nbsp;Developers&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;fault-tolerant,&nbsp;high-throughput&nbsp;distributed&nbsp;backends.\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003EML&nbsp;/&nbsp;AI&nbsp;Engineers&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Any&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Learn&nbsp;to&nbsp;design&nbsp;production-grade&nbsp;AI&nbsp;systems&nbsp;—&nbsp;RAG&nbsp;pipelines,\u003C/p\u003E\u003Cp\u003E&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;inference&nbsp;platforms,&nbsp;and&nbsp;LLM&nbsp;applications&nbsp;at&nbsp;scale&nbsp;the&nbsp;fastest\u003C/p\u003E\u003Cp\u003E&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;growing&nbsp;category&nbsp;of&nbsp;system&nbsp;design&nbsp;interviews\u003C/p\u003E",
+      "prerequisites": [
+        "Working proficiency in at least one programming language (Java, Go, Python, C++, C#, or TypeScript) — you should be able to implement classes, interfaces, and basic multi-threaded code.",
+        "Solid understanding of core data structures (arrays, hash maps, trees, heaps, graphs) and Big-O complexity analysis",
+        "Basic familiarity with relational databases: writing SQL queries, understanding primary keys, indexes, and joins",
+        "Understanding of client–server architecture and the HTTP request/response life cycle",
+        "Helpful but not required (will be covered from first principles):",
+        "Prior exposure to any cloud platform (AWS / GCP / Azure).",
+        "Experience with Docker or any message queue (Kafka, RabbitMQ, SQS).",
+        "Familiarity with Git and GitHub for submitting weekly assignments.",
+        "Any prior exposure to LLM APIs (OpenAI / Anthropic / open-source models) for module. the AI systems",
+        "Not required:",
+        "No prior system design or architecture experience is assumed.",
+        "No DevOps or Kubernetes background needed — operational concepts are taught within the course"
+      ],
+      "learningOutcomes": [
+        "By the end of this 80-hour masterclass, students will be able to:",
+        "1. Master the System Design Interview Framework: Confidently structure any 45–60 minute system design interview — requirements clarification, back-of-the-envelope calculations, API design, high-level architecture, deep dives, and trade-off defense",
+        "2. Design Production-Grade APIs: Apply REST/gRPC/GraphQL API design best practices — versioning, pagination, idempotency, error contracts, and schema evolution.",
+        "3. Design Resilient Distributed Systems: Architect systems with zero single point of failure (SPOF), high availability (99.99%+), sub-second latencies, and horizontal scalability",
+        "4. Master Low-Level Design (LLD) & Clean Architecture: Apply SOLID principles, Gang of Four (GoF) design patterns, clean code, and concurrency primitives to real-world codebases.",
+        "5. Choose the Right Database & Storage Paradigm: Select and justify SQL vs NoSQL, Key-Value, Document, Columnar, Time-Series, Graph, and Vector databases based on access patterns, read/write ratios, and consistency requirements.",
+        "6. Solve Complex Concurrency & Consistency Challenges: Master distributed locking, two-phase commit (2PC), Saga patterns, idempotency, event sourcing, and CQRS.",
+        "7. Apply Specialized Building Blocks: Use unique ID generation (Snowflake), probabilistic data structures (Bloom filters, HyperLogLog, Count-Min Sketch), tries, and spatial indexes to solve classic interview sub-problems",
+        "8. Defend Architecture Trade-offs: Articulate trade-offs like CAP/PACELC, latency vs consistency, throughput vs cost, and push vs pull data model",
+        "9. Ship & Operate Systems Safely: Design deployment pipelines with blue-green and canary releases, feature flags, chaos engineering practices, and cloud cost optimization.",
+        "10. Lead Real-World Incident Management & Observability: Design observability stacks with OpenTelemetry, Prometheus, Grafana, structured logging, and distributed tracing; define SLOs, SLIs, and error budgets",
+        "11. Design AI/LLM-Era Systems: Architect RAG pipelines, vector search platforms, GPU inference serving layers, semantic caches, and end-to-end LLM applications — and answer \"Design ChatGPT\" style interview questions.",
+        "12. Interview & Career Readiness: Perform at the level expected in SDE-2, SDE-3, and Staff Engineer system design rounds at top product companies, with a published architecture portfolio to back it up"
+      ],
+      "featured": true,
+      "isActive": true,
+      "order": 0,
+      "viewCount": 514,
+      "visibleOn": ["sunbeaminfo.in"],
+      "createdAt": "2026-09-02T08:47:09.603Z",
+      "updatedAt": "2026-12-29T14:13:32.937Z",
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1792739011134-9f8501b8.jpg",
+      "duration": {
+        "value": 80,
+        "unit": "hours"
+      },
+      "youtubeUrl": "https://youtu.be/roxr5DvqhfM"
+    },
+    {
+      "_id": "6ad939f43033ed9b494f6a05",
+      "name": "LLMOps Bootcamp: Build, Deploy and Monitor LLM Applications",
+      "slug": "llmops-bootcamp-build-deploy-and-monitor-llm-applications",
+      "category": {
+        "_id": "69dd18cc1a61ea003c322d6d",
+        "name": "SunBeam Certified Courses",
+        "slug": "sunbeam-certified-courses",
+        "icon": "fa-certificate"
+      },
+      "shortDescription": "Building an LLM demo is easy. Running it reliably in production is hard. This bootcamp teaches the engineering practices that take an LLM application from a notebook to a monitored, automated, scalable production system. You will work on one RAG application throughout the course. You will containerize it, evaluate it, serve it, deploy it on Kubernetes, provision its infrastructure with Terraform, ",
+      "description": "\u003Ch3\u003E\u003Cstrong\u003ETrainer:&nbsp;\u003C/strong\u003EAmit&nbsp;Kulkarni&nbsp;\u003Cem\u003E.\u003C/em\u003E\u003C/h3\u003E\u003Ch3\u003E\u003C/h3\u003E\u003Ch3\u003E\u003Cstrong\u003EStart&nbsp;Date&nbsp;:\u003C/strong\u003E\u003C/h3\u003E\u003Cul\u003E\u003Cli\u003E\u003Cstrong\u003E23&nbsp;November&nbsp;2026&nbsp;to&nbsp;6&nbsp;January&nbsp;2027\u003Cu\u003E&nbsp;\u003C/u\u003E\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003E\u003Cstrong style=\"color: rgb(0, 0, 0); background-color: rgb(255, 255, 255);\"\u003ECourse&nbsp;Duration:&nbsp;\u003C/strong\u003E\u003Cstrong style=\"color: rgb(9, 134, 88); background-color: rgb(255, 255, 255);\"\u003E60\u003C/strong\u003E\u003Cstrong style=\"color: rgb(0, 0, 0); background-color: rgb(255, 255, 255);\"\u003E+&nbsp;Hours&nbsp;-&nbsp;\u003C/strong\u003E\u003Cstrong style=\"color: rgb(9, 134, 88); background-color: rgb(255, 255, 255);\"\u003E6\u003C/strong\u003E\u003Cstrong style=\"color: rgb(0, 0, 0); background-color: rgb(255, 255, 255);\"\u003E&nbsp;Weeks&nbsp;(Mon-Fri)&nbsp;\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003E\u003Cstrong style=\"color: rgb(0, 0, 0); background-color: rgb(255, 255, 255);\"\u003ETime:&nbsp;9:\u003C/strong\u003E\u003Cstrong style=\"color: rgb(9, 134, 88); background-color: rgb(255, 255, 255);\"\u003E00\u003C/strong\u003E\u003Cstrong style=\"color: rgb(0, 0, 0); background-color: rgb(255, 255, 255);\"\u003E&nbsp;PM&nbsp;to&nbsp;11:\u003C/strong\u003E\u003Cstrong style=\"color: rgb(9, 134, 88); background-color: rgb(255, 255, 255);\"\u003E00\u003C/strong\u003E\u003Cstrong style=\"color: rgb(0, 0, 0); background-color: rgb(255, 255, 255);\"\u003E&nbsp;PM\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003E\u003Cstrong style=\"background-color: rgb(255, 255, 255);\"\u003ERecordings&nbsp;available&nbsp;till&nbsp;23-April-2027\u003C/strong\u003E\u003C/li\u003E\u003C/ul\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch3\u003E\u003Cstrong\u003EFees&nbsp;&amp;&nbsp;Offers\u003C/strong\u003E\u003C/h3\u003E\u003Cul\u003E\u003Cli\u003E\u003Cstrong\u003E&nbsp;Fees:&nbsp;Rs&nbsp;16,999/-\u003C/strong\u003E\u003C/li\u003E\u003C/ul\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003EOffers:\u003C/strong\u003E\u003C/p\u003E\u003Cul\u003E\u003Cli\u003E\u003Cstrong\u003EEarly&nbsp;Bird&nbsp;offer&nbsp;&nbsp;Rs.&nbsp;14,999-&nbsp;till&nbsp;16-Nov-2026&nbsp;\u003C/strong\u003E\u003C/li\u003E\u003Cli\u003E\u003Cstrong\u003EGroup&nbsp;of&nbsp;5&nbsp;students&nbsp;Rs.&nbsp;14,222/&nbsp;each&nbsp;till&nbsp;16-Nov&nbsp;2026\u003C/strong\u003E\u003C/li\u003E\u003C/ul\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003EWho&nbsp;Should&nbsp;Join&nbsp;This&nbsp;Course&nbsp;DevOps&nbsp;and&nbsp;cloud&nbsp;engineers&nbsp;moving&nbsp;into&nbsp;AI&nbsp;and&nbsp;LLM&nbsp;infrastructure&nbsp;ML&nbsp;and&nbsp;AI&nbsp;engineers&nbsp;who&nbsp;can&nbsp;build&nbsp;models&nbsp;and&nbsp;apps&nbsp;but&nbsp;need&nbsp;production&nbsp;deployment&nbsp;skills&nbsp;Backend&nbsp;and&nbsp;full-stack&nbsp;developers&nbsp;adding&nbsp;LLM&nbsp;features&nbsp;to&nbsp;their&nbsp;products&nbsp;Software&nbsp;engineers&nbsp;and&nbsp;tech&nbsp;leads&nbsp;responsible&nbsp;for&nbsp;running&nbsp;AI&nbsp;systems&nbsp;reliably&nbsp;Platform&nbsp;and&nbsp;SRE&nbsp;engineers&nbsp;who&nbsp;will&nbsp;support&nbsp;LLM&nbsp;workloads&nbsp;Final-year&nbsp;students&nbsp;and&nbsp;early-career&nbsp;professionals&nbsp;with&nbsp;Python&nbsp;and&nbsp;Linux&nbsp;basics&nbsp;who&nbsp;want&nbsp;an&nbsp;AI&nbsp;infrastructure&nbsp;career\u003C/strong\u003E\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003EWho&nbsp;Should&nbsp;Join&nbsp;This&nbsp;Course\u003C/strong\u003E\u003C/p\u003E\u003Cp\u003EDevOps&nbsp;and&nbsp;cloud&nbsp;engineers&nbsp;moving&nbsp;into&nbsp;AI&nbsp;and&nbsp;LLM&nbsp;infrastructure\u003C/p\u003E\u003Cp\u003EML&nbsp;and&nbsp;AI&nbsp;engineers&nbsp;who&nbsp;can&nbsp;build&nbsp;models&nbsp;and&nbsp;apps&nbsp;but&nbsp;need&nbsp;production&nbsp;deployment&nbsp;skills\u003C/p\u003E\u003Cp\u003EBackend&nbsp;and&nbsp;full-stack&nbsp;developers&nbsp;adding&nbsp;LLM&nbsp;features&nbsp;to&nbsp;their&nbsp;products\u003C/p\u003E\u003Cp\u003ESoftware&nbsp;engineers&nbsp;and&nbsp;tech&nbsp;leads&nbsp;responsible&nbsp;for&nbsp;running&nbsp;AI&nbsp;systems&nbsp;reliably\u003C/p\u003E\u003Cp\u003EPlatform&nbsp;and&nbsp;SRE&nbsp;engineers&nbsp;who&nbsp;will&nbsp;support&nbsp;LLM&nbsp;workloads\u003C/p\u003E\u003Cp\u003EFinal-year&nbsp;students&nbsp;and&nbsp;early-career&nbsp;professionals&nbsp;with&nbsp;Python&nbsp;and&nbsp;Linux&nbsp;basics&nbsp;who&nbsp;want&nbsp;an\u003C/p\u003E\u003Cp\u003EAI&nbsp;infrastructure&nbsp;career\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003EWho&nbsp;This&nbsp;Course&nbsp;Is&nbsp;Not&nbsp;For\u003C/strong\u003E\u003C/p\u003E\u003Cp\u003EComplete&nbsp;beginners&nbsp;to&nbsp;programming&nbsp;or&nbsp;Linux\u003C/p\u003E\u003Cp\u003ELearners&nbsp;looking&nbsp;for&nbsp;model-building&nbsp;theory&nbsp;or&nbsp;deep&nbsp;research&nbsp;topics&nbsp;(this&nbsp;course&nbsp;focuses&nbsp;\u003C/p\u003E\u003Cp\u003Eon&nbsp;deploying&nbsp;and&nbsp;operating&nbsp;LLM&nbsp;systems\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003ETools&nbsp;and&nbsp;Technologies&nbsp;Covered\u003C/strong\u003E\u003C/p\u003E\u003Cp\u003EVersion&nbsp;control&nbsp;&nbsp;&nbsp;=========&nbsp;&nbsp;Git,&nbsp;GitHub\u003C/p\u003E\u003Cp\u003EContainers&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=========&nbsp;&nbsp;Docker,&nbsp;Docker&nbsp;Compose,&nbsp;Trivy\u003C/p\u003E\u003Cp\u003EOrchestration&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=========&nbsp;&nbsp;Kubernetes&nbsp;(kind),&nbsp;Helm\u003C/p\u003E\u003Cp\u003EModel&nbsp;serving&nbsp;&nbsp;&nbsp;&nbsp;=========&nbsp;&nbsp;vLLM,&nbsp;KServe\u003C/p\u003E\u003Cp\u003EGateway&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;==========&nbsp;LiteLLM\u003C/p\u003E\u003Cp\u003EExperiment&nbsp;tracking&nbsp;======&nbsp;&nbsp;MLflow\u003C/p\u003E\u003Cp\u003EFine-tuning&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;==========&nbsp;&nbsp;Hugging&nbsp;Face&nbsp;PEFT,&nbsp;TRL\u003C/p\u003E\u003Cp\u003EVector&nbsp;database&nbsp;=========&nbsp;&nbsp;Qdrant\u003C/p\u003E\u003Cp\u003EEvaluation&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=========&nbsp;&nbsp;DeepEval\u003C/p\u003E\u003Cp\u003EInfrastructure&nbsp;as&nbsp;Code&nbsp;====&nbsp;&nbsp;Terraform\u003C/p\u003E\u003Cp\u003ECI/CD&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;==========&nbsp;&nbsp;Jenkins\u003C/p\u003E\u003Cp\u003EObservability&nbsp;&nbsp;&nbsp;&nbsp;==========&nbsp;&nbsp;Langfuse,&nbsp;Prometheus,&nbsp;Grafana\u003C/p\u003E\u003Cp\u003EGuardrails&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;==========&nbsp;Guardrails&nbsp;AI\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003E\u003Cstrong\u003E\u003Cem\u003EWhat&nbsp;You&nbsp;Will&nbsp;Walk&nbsp;Away&nbsp;WithA&nbsp;complete,&nbsp;deployable&nbsp;LLM&nbsp;application&nbsp;repository&nbsp;Working&nbsp;Dockerfiles,&nbsp;Helm&nbsp;charts,&nbsp;Terraform&nbsp;modules&nbsp;and&nbsp;Jenkins&nbsp;pipelines&nbsp;An&nbsp;evaluation&nbsp;suite&nbsp;and&nbsp;release&nbsp;gate&nbsp;you&nbsp;can&nbsp;reuse&nbsp;in&nbsp;your&nbsp;own&nbsp;projectsA&nbsp;production-readiness&nbsp;checklist&nbsp;for&nbsp;future&nbsp;LLM&nbsp;projects&nbsp;A&nbsp;portfolio&nbsp;project&nbsp;you&nbsp;can&nbsp;show&nbsp;to&nbsp;employers&nbsp;or&nbsp;clients\u003C/em\u003E\u003C/strong\u003E\u003C/p\u003E",
+      "duration": {
+        "value": 60,
+        "unit": "hours"
+      },
+      "prerequisites": [
+        "Basic knowledge of Python (functions, packages, basic APIs)",
+        "Basic Linux command line skills (files, processes, permissions, shell scripts)",
+        "Basic familiarity with LLM APIs (for example, calling a chat-completion endpoint)",
+        "Basic understanding of Git (clone, commit, push)",
+        "No prior knowledge of Docker, Kubernetes, Terraform or Jenkins is required. They are taught from scratch."
+      ],
+      "learningOutcomes": [
+        "By the end of this course, you will be able to:",
+        "1. Explain the LLM application lifecycle and how LLMOps differs from traditional MLOps and DevOps.",
+        "2. Version prompts and configuration in Git, and manage changes through pull requests.",
+        "3. Containerize LLM applications with Docker, secure and optimize images, and run multi-service stacks with Docker Compose.",
+        "4. Route, cache and budget LLM calls through a LiteLLM gateway with fallback.",
+        "5. Track experiments and register models with MLflow.",
+        "6. Fine-tune open models with LoRA/QLoRA using PEFT and TRL, and manage adapters and checkpoints",
+        "7. Serve open models with vLLM and tune inference with quantization, batching and load testing.",
+        "8. Run a RAG application as a production workload with Qdrant.",
+        "9. Build automated evaluation suites with DeepEval, including golden datasets, LLM-as-judge checks, regression tests and release gates",
+        "10. Deploy and operate applications on Kubernetes, including config, secrets, storage, probes, resource limits, autoscaling and GPU scheduling.",
+        "11. Package full stacks with Helm.",
+        "12. Serve LLMs at scale with KServe, using canary rollouts and autoscaling.",
+        "13. Provision repeatable infrastructure for dev, staging and production with Terraform.",
+        "14. Build Jenkins CI/CD pipelines that lint, test, scan, build, evaluate, deploy and roll back automatically.",
+        "15. Trace LLM requests with Langfuse, build Prometheus and Grafana dashboards, and set up alerts, drift monitoring and audit trails.",
+        "16. Secure LLM applications against prompt injection and data leakage using Guardrails AI and the OWASP LLM Top 10.",
+        "17. Deliver and present a production-ready LLM system with a readiness checklist."
+      ],
+      "featured": true,
+      "isActive": true,
+      "order": 0,
+      "viewCount": 1701,
+      "visibleOn": ["sunbeaminfo.in"],
+      "createdAt": "2026-10-21T22:17:24.159Z",
+      "updatedAt": "2026-12-28T22:35:37.882Z",
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1792922906129-3102f6f3.jpg"
+    }
+  ]
+}
